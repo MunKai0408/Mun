@@ -66,7 +66,7 @@ find "$DEST" -maxdepth 2 | head -60
 # ---------------------------------------------------------------- build unsigned
 XCPROJ="$(find "$DEST" -maxdepth 1 -name '*.xcodeproj' | head -1)"
 echo "XCPROJ=$XCPROJ"
-xcodebuild -project "$XCPROJ" -target "Cane and Able" -configuration Release \
+xcodebuild -project "$XCPROJ" -scheme "Cane and Able" -configuration Release \
   -destination 'generic/platform=iOS' -derivedDataPath "$WORK/dd" \
   CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGNING_IDENTITY="" \
   build
