@@ -33,7 +33,7 @@ def main():
     wt = ""
     for attempt in range(3):
         p = subprocess.run(
-            ["node", os.path.join(ci_dir, "genwt.js"), "x", token_file, UA,
+            ["node", os.path.join(ci_dir, "genwt.cjs"), "x", token_file, UA,
              "https://gofile.io/d/" + CODE],
             cwd=ci_dir, capture_output=True, text=True,
         )
