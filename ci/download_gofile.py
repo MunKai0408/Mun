@@ -15,6 +15,9 @@ def main():
     out = sys.argv[1]
     ci_dir = os.path.dirname(os.path.abspath(__file__))
 
+    nv = subprocess.run(["node", "--version"], capture_output=True, text=True)
+    print("node version:", nv.stdout.strip(), nv.stderr.strip(), flush=True)
+
     # 1. Guest account token.
     req = urllib.request.Request(
         "https://api.gofile.io/accounts", method="POST", headers={"User-Agent": UA}
@@ -26,12 +29,21 @@ def main():
         f.write(token)
     print("guest token acquired", flush=True)
 
-    # 2. Website token via node + wt.obf.js (genwt.js reads wt.obf.js from cwd).
-    wt = subprocess.run(
-        ["node", os.path.join(ci_dir, "genwt.js"), "x", token_file, UA,
-         "https://gofile.io/d/" + CODE],
-        cwd=ci_dir, capture_output=True, text=True, check=True,
-    ).stdout.strip()
+    # 2. Website token via node + wt.obf.js (retry; print stderr on failure).
+    wt = ""
+    for attempt in range(3):
+        p = subprocess.run(
+            ["node", os.path.join(ci_dir, "genwt.js"), "x", token_file, UA,
+             "https://gofile.io/d/" + CODE],
+            cwd=ci_dir, capture_output=True, text=True,
+        )
+        if p.returncode == 0 and p.stdout.strip():
+            wt = p.stdout.strip()
+            break
+        print("genwt attempt", attempt + 1, "failed rc =", p.returncode, flush=True)
+        print("genwt stdout:", p.stdout, flush=True)
+        print("genwt stderr:", p.stderr, flush=True)
+    assert wt, "could not compute website token"
     print("website token computed, length", len(wt), flush=True)
 
     # 3. Resolve the direct download link.
