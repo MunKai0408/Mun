@@ -58,6 +58,35 @@ if [ "$(uname -m)" = "arm64" ]; then
 fi
 
 # ---------------------------------------------------------------- create Xcode project
+# Ren'Py 8.0.3's ios_create ignores its project argument when building the
+# dump and uses project.current instead (the bundled tutorial when run
+# headless), so the Xcode project would be named "RenPyTutorialGame".
+# Patch ios.rpy to use the passed project, then drop its stale .rpyc so the
+# launcher recompiles the edited file.
+python3 - "$SDK/launcher/game/ios.rpy" <<'PY'
+import sys
+
+fn = sys.argv[1]
+s = open(fn, encoding="utf-8").read()
+old = """    def ios_create(p=None, gui=True, target=None):
+        project.current.update_dump(force=True, gui=gui)
+
+        name = project.current.dump.get("name", None)
+        version = project.current.dump.get("version", None)"""
+new = """    def ios_create(p=None, gui=True, target=None):
+        if p is None:
+            p = project.current
+
+        p.update_dump(force=True, gui=gui)
+
+        name = p.dump.get("name", None)
+        version = p.dump.get("version", None)"""
+assert old in s, "ios.rpy ios_create block not found - SDK layout changed?"
+open(fn, "w", encoding="utf-8").write(s.replace(old, new))
+print("IOS.RPY PATCHED")
+PY
+rm -f "$SDK/launcher/game/ios.rpyc"
+
 DEST="$WORK/xcode"
 "$SDK/renpy.sh" "$SDK/launcher" ios_create "$PROJ" "$DEST"
 echo "--- Xcode project tree ---"
