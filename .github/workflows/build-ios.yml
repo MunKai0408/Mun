@@ -19,6 +19,10 @@ jobs:
         with:
           python-version: "3.11"
 
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
       - name: Build unsigned IPA and upload to GoFile
         shell: bash
         run: |
@@ -30,7 +34,7 @@ jobs:
         shell: bash
         run: |
           mkdir -p ci-results
-          if [ -f build.log ]; then tail -n 4000 build.log > ci-results/build.log; fi
+          if [ -f build.log ]; then tail -n 4000 build.log > ci-results/build.log; else echo "build.log missing at workspace root" > ci-results/build-missing.txt; ls -la >> ci-results/build-missing.txt; fi
           if [ -f work/result.json ]; then cp work/result.json ci-results/result.json; fi
           echo "job_status=${{ job.status }}" > ci-results/status.txt
           date -u >> ci-results/status.txt
