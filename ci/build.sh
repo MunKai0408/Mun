@@ -45,9 +45,12 @@ cd "$WORK"
 curl -sL -o sdk.zip https://www.renpy.org/dl/8.0.3/renpy-8.0.3-sdk.zip
 curl -sL -o renios.zip https://www.renpy.org/dl/8.0.3/renpy-8.0.3-renios.zip
 unzip -q sdk.zip
+curl -sL -o rapt.zip https://www.renpy.org/dl/8.0.3/renpy-8.0.3-rapt.zip
+unzip -q rapt.zip -d renpy-8.0.3-sdk
 unzip -q renios.zip -d renpy-8.0.3-sdk
 SDK="$WORK/renpy-8.0.3-sdk"
 ls "$SDK/renios"
+ls "$SDK/rapt"
 
 # The SDK's macOS binaries are x86_64; make sure Rosetta exists on arm64 runners.
 if [ "$(uname -m)" = "arm64" ]; then
