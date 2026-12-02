@@ -56,7 +56,7 @@ fi
 
 # ---------------------------------------------------------------- create Xcode project
 DEST="$WORK/xcode"
-"$SDK/renpy.sh" launcher ios_create "$PROJ" "$DEST"
+"$SDK/renpy.sh" "$SDK/launcher" ios_create "$PROJ" "$DEST"
 echo "--- Xcode project tree ---"
 find "$DEST" -maxdepth 2 | head -60
 
@@ -85,7 +85,7 @@ unzip -l "$WORK/CaneAndAble.ipa" | head -20
 # ---------------------------------------------------------------- upload to GoFile
 RESP="$(curl -s -F "file=@$WORK/CaneAndAble.ipa" https://upload.gofile.io/uploadfile)"
 echo "GOFILE RESPONSE: $RESP"
-python3 - "$RESP" "$WORK/CaneAndAble.ipa" <<'PY'
+python3 - "$RESP" "$WORK/CaneAndAble.ipa" "$WORK" <<'PY'
 import hashlib
 import json
 import os
@@ -104,7 +104,7 @@ result = {
     "ipa_size": os.path.getsize(path),
     "ipa_md5": h.hexdigest(),
 }
-with open("work/result.json", "w") as f:
+with open(os.path.join(sys.argv[3], "result.json"), "w") as f:
     json.dump(result, f, indent=2)
 print("RESULT:", result)
 assert resp.get("status") == "ok" and result["downloadPage"], "GoFile upload failed"
