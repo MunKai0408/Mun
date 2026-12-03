@@ -1,0 +1,45 @@
+name: build-ios-xxx-v4
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Build unsigned IPA (v4, shrunk movies + v4 fixes) and upload to GoFile
+        shell: bash
+        run: |
+          set -o pipefail
+          bash ci/build_xxx_v4.sh 2>&1 | tee build_xxx_v4.log
+
+      - name: Report results to renpy-ios-results branch
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p ci-results
+          if [ -f build_xxx_v4.log ]; then tail -n 4000 build_xxx_v4.log > ci-results/build_xxx_v4.log; else echo "build_xxx_v4.log missing at workspace root" > ci-results/build-v4-missing.txt; ls -la >> ci-results/build-v4-missing.txt; fi
+          if [ -f work_xxx/result.json ]; then cp work_xxx/result.json ci-results/result_v4.json; fi
+          if [ -f work_xxx/shrink_report.json ]; then cp work_xxx/shrink_report.json ci-results/shrink_report_v4.json; fi
+          if [ -f work_xxx/pack_manifest.json ]; then cp work_xxx/pack_manifest.json ci-results/pack_manifest_v4.json; fi
+          echo "job_status=${{ job.status }}" > ci-results/status_v4.txt
+          date -u >> ci-results/status_v4.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f ci-results
+          git commit -m "CI results (xxx v4)" || echo "nothing to commit"
+          git push --force origin HEAD:renpy-ios-results || true
