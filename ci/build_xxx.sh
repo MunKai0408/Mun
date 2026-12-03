@@ -79,6 +79,15 @@ fi
 # ---------------------------------------------------------------- create Xcode project
 # Ren'Py 8.4.1's ios_create_command passes its project argument correctly
 # (verified in the SDK source), so no ios.rpy patch is needed here.
+# iOS builds set game_only_update -> include_update, so ios_create's
+# Distributor calls make_key_pem(), which READS a valid ECDSA update.pem
+# from the project dir and crashes (FileNotFoundError) when it is absent
+# (run #3 failed exactly here). Generate one with the SDK's own python
+# (it bundles ecdsa) — same recipe as the launcher's "Generate Update Key".
+if [ ! -f "$PROJ/update.pem" ]; then
+  "$SDK/lib/py3-mac-universal/python" -c "import ecdsa; open('$PROJ/update.pem','wb').write(ecdsa.SigningKey.generate(curve=ecdsa.NIST256p).to_pem())"
+  echo "generated $PROJ/update.pem"
+fi
 DEST="$WORK/xcode"
 "$SDK/renpy.sh" "$SDK/launcher" ios_create "$PROJ" "$DEST"
 echo "--- Xcode project tree ---"
