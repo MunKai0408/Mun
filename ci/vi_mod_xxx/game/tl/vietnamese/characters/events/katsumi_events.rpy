@@ -9652,3 +9652,7 @@ translate vietnamese strings:
     old "MC will do it"
     new "MC sẽ làm điều đó"
 
+translate vietnamese strings:
+
+    old "A 'cute' sheart-shaped butt plug. A slutty engagement ring."
+    new "Một chiếc nút hậu môn hình trái tim 'dễ thương'. Một chiếc nhẫn đính hôn dâm đãng."

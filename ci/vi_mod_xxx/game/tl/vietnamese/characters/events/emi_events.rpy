@@ -124,7 +124,7 @@ translate vietnamese emi_e2_d557c033:
 translate vietnamese emi_e2_7de530ff:
 
     # "{color=#c20909ff}[[STR CHECK FAILED]{/color}"
-    "{color=#c20909ff}[[STR CHECK FAILED]{/color}"
+    "{color=#c20909ff}[[KIỂM TRA SỨC MẠNH THẤT BẠI]{/color}"
 
 # game/characters/events/emi_events.rpy:46
 translate vietnamese emi_e2_6cd67ac4:
@@ -178,7 +178,7 @@ translate vietnamese emi_e2_689cec7d:
 translate vietnamese emi_e2_343b7c09:
 
     # "{color=#0abb28ff}[[STR CHECK SUCCEEDED]{/color}"
-    "{color=#0abb28ff}[[STR CHECK SUCCEEDED]{/color}"
+    "{color=#0abb28ff}[[KIỂM TRA SỨC MẠNH THÀNH CÔNG]{/color}"
 
 # game/characters/events/emi_events.rpy:68
 translate vietnamese emi_e2_852d9776:
@@ -202,7 +202,7 @@ translate vietnamese emi_e2_0aab495b:
 translate vietnamese emi_e2_eb513b4d:
 
     # "{color=#c20909ff}[[AGI CHECK FAILED]{/color}"
-    "{color=#c20909ff}[[AGI CHECK FAILED]{/color}"
+    "{color=#c20909ff}[[KIỂM TRA SỰ NHANH NHẸN THẤT BẠI]{/color}"
 
 # game/characters/events/emi_events.rpy:78
 translate vietnamese emi_e2_99339fbc:
@@ -250,7 +250,7 @@ translate vietnamese emi_e2_689cec7d_1:
 translate vietnamese emi_e2_1fe43b91:
 
     # "{color=#0abb28ff}[[AGI CHECK SUCCEEDED]{/color}"
-    "{color=#0abb28ff}[[AGI CHECK SUCCEEDED]{/color}"
+    "{color=#0abb28ff}[[KIỂM TRA SỰ NHANH NHẸN THÀNH CÔNG]{/color}"
 
 # game/characters/events/emi_events.rpy:98
 translate vietnamese emi_e2_3a403d65:
@@ -8154,3 +8154,7 @@ translate vietnamese strings:
     old "Yes (Sex)"
     new "Có (Tình dục)"
 
+translate vietnamese strings:
+
+    old "The ability to change your body freely at will. As you grow stronger, your range of transformation becomes wider."
+    new "Khả năng thay đổi cơ thể một cách tự do theo ý muốn. Khi bạn mạnh lên, phạm vi biến hình của bạn sẽ ngày càng rộng hơn."
