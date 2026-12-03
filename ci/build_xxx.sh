@@ -40,12 +40,14 @@ cp -R "$ROOT/ci/vi_mod_xxx/game/." "$PROJ/game/"
 ls "$PROJ/game/tl/vietnamese" | head
 
 # Patched fonts (Vietnamese glyphs merged in), shipped base64-encoded
-# because the repo push channel is text-only.
-base64 -d "$ROOT/ci/fonts_b64/Dialog Regular.ttf.b64" > "$PROJ/game/gui/fonts/Dialog Regular.ttf"
-base64 -d "$ROOT/ci/fonts_b64/Lato-Regular.ttf.b64" > "$PROJ/game/gui/fonts/Lato-Regular.ttf"
-base64 -d "$ROOT/ci/fonts_b64/AtkinsonHyperlegible-Bold.ttf.b64" > "$PROJ/game/gui/fonts/AtkinsonHyperlegible-Bold.ttf"
-base64 -d "$ROOT/ci/fonts_b64/Aller_Rg.ttf.b64" > "$PROJ/game/phone/assets/Aller_Rg.ttf"
-cat "$ROOT"/ci/fonts_b64/Metropolis-Regular.otf.b64.part* | base64 -d > "$PROJ/game/phone/assets/Metropolis-Regular.otf"
+# because the repo push channel is text-only. (BSD base64 on macOS takes
+# no positional input file, so decode with python3 instead.)
+decode_b64() { python3 -c "import base64,sys; open(sys.argv[2],'wb').write(base64.b64decode(open(sys.argv[1]).read()))" "$1" "$2"; }
+decode_b64 "$ROOT/ci/fonts_b64/Dialog Regular.ttf.b64" "$PROJ/game/gui/fonts/Dialog Regular.ttf"
+decode_b64 "$ROOT/ci/fonts_b64/Lato-Regular.ttf.b64" "$PROJ/game/gui/fonts/Lato-Regular.ttf"
+decode_b64 "$ROOT/ci/fonts_b64/AtkinsonHyperlegible-Bold.ttf.b64" "$PROJ/game/gui/fonts/AtkinsonHyperlegible-Bold.ttf"
+decode_b64 "$ROOT/ci/fonts_b64/Aller_Rg.ttf.b64" "$PROJ/game/phone/assets/Aller_Rg.ttf"
+cat "$ROOT"/ci/fonts_b64/Metropolis-Regular.otf.b64.part* | python3 -c "import base64,sys; open(sys.argv[1],'wb').write(base64.b64decode(sys.stdin.read()))" "$PROJ/game/phone/assets/Metropolis-Regular.otf"
 ls -la "$PROJ/game/gui/fonts" "$PROJ/game/phone/assets"
 
 # Optional app icon from the Mac bundle (ios_populate tolerates its absence).
