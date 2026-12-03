@@ -36,10 +36,16 @@ mkdir -p "$PROJ"
 cp -R "$GAME_SRC" "$PROJ/game"
 rm -rf "$PROJ/game/cache"
 
-# Vietnamese mod files shipped in this repo (cleaned tl/vietnamese +
-# zzz_vi.rpy). Loose files override archived ones at runtime.
-cp -R "$ROOT/ci/vi_mod_agent17/game/." "$PROJ/game/"
-ls "$PROJ/game/tl/vietnamese/script" | head
+# Vietnamese mod bootstrap (zzz_vi.rpy) only. The fixed tl/vietnamese is
+# NOT copied here as .rpy: the stock archive.rpa already ships
+# tl/vietnamese/*.rpyc, and Ren'Py loads BOTH a loose .rpy and the archived
+# .rpyc of the same module (they are distinct script entries), so every
+# string translation registers twice and the launch dies with
+# "A translation for ... already exists" (run #2 failure, adel.rpy).
+# Instead the tl is compiled to .rpyc once the SDK is available (below)
+# and only the .rpyc files are copied in: a loose .rpyc shadows the
+# archived .rpyc by filename, so only the fixed copy ever loads.
+cp "$ROOT/ci/vi_mod_agent17/game/zzz_vi.rpy" "$PROJ/game/"
 
 # Optional app icon from the Mac bundle (ios_populate tolerates its absence).
 if [ -f "$APP_RES/icon.icns" ]; then
@@ -68,6 +74,33 @@ ls "$SDK/rapt"
 if [ "$(uname -m)" = "arm64" ]; then
   /usr/bin/pgrep -q oahd || softwareupdate --install-rosetta --agree-to-license || true
 fi
+
+# ---------------------------------------------------------------- compile tl
+# Compile the fixed tl/vietnamese .rpy sources to .rpyc in a standalone
+# staging project (no game archive present, so nothing double-loads), then
+# copy ONLY the .rpyc files into the project. A loose .rpyc shadows the
+# stock archived .rpyc of the same name (filesystem is scanned before
+# archives), so the shipped Vietnamese inside archive.rpa never loads and
+# the fixed translation registers exactly once. Verified locally with the
+# 8.3.0 SDK: real game + .rpyc-only tl launches to the main menu with
+# language=vietnamese; the same game with loose .rpy tl reproduces the
+# run #2 "already exists" crash.
+STAGE="$WORK/tl_stage"
+mkdir -p "$STAGE/game"
+cp -R "$ROOT/ci/vi_mod_agent17/game/tl" "$STAGE/game/"
+SDL_VIDEODRIVER=dummy "$SDK/renpy.sh" "$STAGE" compile
+cd "$STAGE/game"
+find tl -name '*.rpyc' -print0 | while IFS= read -r -d '' f; do
+  mkdir -p "$PROJ/game/$(dirname "$f")"
+  cp "$f" "$PROJ/game/$f"
+done
+cd "$WORK"
+N_RPYC=$(find "$PROJ/game/tl" -name '*.rpyc' | wc -l | tr -d ' ')
+N_RPY=$(find "$PROJ/game/tl" -name '*.rpy' | wc -l | tr -d ' ')
+echo "tl files in project: $N_RPYC rpyc, $N_RPY rpy"
+[ "$N_RPYC" = "72" ] || { echo "EXPECTED 72 tl .rpyc, got $N_RPYC"; exit 1; }
+[ "$N_RPY" = "0" ] || { echo "LOOSE tl .rpy IN PROJECT - WOULD DOUBLE-LOAD"; exit 1; }
+ls "$PROJ/game/tl/vietnamese/script" | head
 
 # ---------------------------------------------------------------- create Xcode project
 # Ren'Py 8.0.3's ios_create ignores its project argument when building the
