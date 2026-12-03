@@ -1,0 +1,28 @@
+name: Join and upload IPA
+
+on:
+  workflow_dispatch:
+
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join parts and upload
+        run: python3 ci/join_parts.py
+      - name: Publish result
+        if: always()
+        run: |
+          cp join_result.json /tmp/join_result.json 2>/dev/null || echo '{"error":"no result file"}' > /tmp/join_result.json
+          mkdir -p /tmp/results && cd /tmp/results
+          git init -q
+          git config user.email "ci@example.com"
+          git config user.name "ci"
+          git remote add origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+          git fetch -q origin renpy-ios-results || true
+          git checkout -q -B renpy-ios-results origin/renpy-ios-results || git checkout -q --orphan renpy-ios-results
+          mkdir -p ci-results
+          cp /tmp/join_result.json ci-results/join_result.json
+          git add -f ci-results/join_result.json
+          git commit -qm "join result" || true
+          git push -q -f origin renpy-ios-results
