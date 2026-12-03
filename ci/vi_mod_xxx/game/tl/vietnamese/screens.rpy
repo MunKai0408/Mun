@@ -48,7 +48,7 @@ translate vietnamese strings:
 
     # game/screens.rpy:329
     old "Preferences"
-    new "Tùy chọn"
+    new "Việt Hoá Bởi Bear"
 
     # game/screens.rpy:333
     old "End Replay"
