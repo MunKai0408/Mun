@@ -3,6 +3,7 @@
 set -euxo pipefail
 
 WORK="$PWD/work_country"
+ROOT="$PWD"
 mkdir -p "$WORK"
 
 # ---------------------------------------------------------------- download game
@@ -20,6 +21,12 @@ PROJ="$WORK/project"
 mkdir -p "$PROJ"
 cp -R "$GAME_SRC" "$PROJ/game"
 rm -rf "$PROJ/game/cache"
+
+# Vietnamese mod files shipped in this repo (translated config JSONs,
+# tl/vi translation files, and the zzz_vi.rpy language registration).
+# Loose files override the game's archived ones at runtime.
+cp -R "$ROOT/ci/vi_mod/game/." "$PROJ/game/"
+ls -la "$PROJ/game/tl/vi" "$PROJ/game/config/json"
 
 # Optional app icon from the Mac bundle (ios_populate tolerates its absence).
 if [ -f "$APP_RES/icon.icns" ]; then
