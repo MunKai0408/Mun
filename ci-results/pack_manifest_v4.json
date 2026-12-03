@@ -1,0 +1,10 @@
+{
+ "replaced": {
+  "movies/opening_video.webm": {
+   "old_size": 582406959,
+   "new_size": 23918680
+  }
+ },
+ "kept": 1630,
+ "saved_bytes": 558488279
+}

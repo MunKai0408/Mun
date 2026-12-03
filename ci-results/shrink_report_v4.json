@@ -1,0 +1,25 @@
+{
+ "target_total": 4150000000,
+ "stages": [
+  {
+   "threshold_kbps": 30000,
+   "crf": 30,
+   "encoded": [
+    "opening_video.webm"
+   ]
+  }
+ ],
+ "files": {
+  "opening_video.webm": {
+   "status": "replaced",
+   "crf": 30,
+   "old_size": 582406959,
+   "new_size": 23918680,
+   "duration": 20.0,
+   "new_duration": 20.0,
+   "alpha": true
+  }
+ },
+ "projected_total": 3877079447,
+ "movies_total_after": 3372982696
+}
