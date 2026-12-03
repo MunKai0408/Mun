@@ -1,0 +1,2332 @@
+{
+  "Voice Replay": {
+    "en": "Voice Replay",
+    "es": "Repetición {font=gui/font/fa.ttf}{/font}",
+    "zhcn": "重播语音",
+    "zhtw": "重播語音",
+    "th": "เล่นเสียงซ้ำ",
+    "ru": "Повтор реплики",
+    "ar": "إعادة تشغيل الصوت",
+    "vi": "Phát lại giọng"
+  },
+  "Back": {
+    "en": "Back",
+    "es": "Atrás",
+    "zhcn": "回退",
+    "zhtw": "返回",
+    "th": "กลับ",
+    "ru": "Назад",
+    "ar": "العودة",
+    "vi": "Quay lại"
+  },
+  "History": {
+    "en": "History",
+    "es": "Historia",
+    "zhcn": "历史",
+    "zhtw": "歷史",
+    "th": "บันทึก",
+    "ru": "История",
+    "ar": "التاريخ",
+    "vi": "Lịch sử"
+  },
+  "Unseen Text": {
+    "en": "Unseen Text",
+    "es": "Texto no Visto",
+    "zhcn": "未读文本",
+    "zhtw": "未讀文本",
+    "th": "ซ่อนข้อความ",
+    "ru": "Непрочитанный текст",
+    "ar": "نص غير مرئي",
+    "vi": "Văn bản chưa xem"
+  },
+  "After Choices": {
+    "en": "After Choices",
+    "es": "Después de las Elecciones",
+    "zhcn": "选项后继续",
+    "zhtw": "選擇後",
+    "th": "หลังตัวเลือก",
+    "ru": "После выбора",
+    "ar": "بعد الخيارات",
+    "vi": "Sau lựa chọn"
+  },
+  "Skip": {
+    "en": "Skip",
+    "es": "Salta",
+    "zhcn": "快进",
+    "zhtw": "略過",
+    "th": "ข้าม",
+    "ru": "Пропуск",
+    "ar": "تخطي",
+    "vi": "Bỏ qua"
+  },
+  "Auto": {
+    "en": "Auto",
+    "es": "Auto",
+    "zhcn": "自动",
+    "zhtw": "自動",
+    "th": "ออโต้",
+    "ru": "Авто",
+    "ar": "تلقائي",
+    "vi": "Tự động"
+  },
+  "Save": {
+    "en": "Save",
+    "es": "Guardar",
+    "zhcn": "保存",
+    "zhtw": "儲存",
+    "th": "เซฟ",
+    "ru": "Сохранить",
+    "ar": "حفظ",
+    "vi": "Lưu"
+  },
+  "Changing this field will require the game to reload.\n Do you wish to continue?": {
+    "en": "Changing this field will require the game to reload.\n Do you wish to continue?",
+    "es": "Al cargar se perderá el progreso no guardado.\n¿Seguro que quieres hacer esto?",
+    "zhcn": "該設置將在您下次運行遊戲時生效",
+    "zhtw": "該設置將在您下次運行遊戲時生效",
+    "th": "การเปลี่ยนการตั้งค่าตรงนี้จะทำให้เกมเปิดปิดใหม่ ต้องการที่จะเปลี่ยนหรือไม่?",
+    "ru": "Изменение этого параметра потребует перезагрузки игры.\nПродолжить?",
+    "ar": "تغيير هذا الحقل سيتطلب إعادة تحميل اللعبة. هل ترغب في المتابعة؟",
+    "vi": "Thay đổi trường này sẽ yêu cầu trò chơi tải lại.\n Bạn có muốn tiếp tục không?"
+  },
+  "Q.Save": {
+    "en": "Q.Save",
+    "es": "Guardar R.",
+    "zhcn": "快存",
+    "zhtw": "Q.儲存",
+    "th": "เซฟ",
+    "ru": "Быстрое сохранение",
+    "ar": "حفظ.سريع",
+    "vi": "Lưu nhanh"
+  },
+  "Q.Load": {
+    "en": "Q.Load",
+    "es": "Cargar R.",
+    "zhcn": "快读",
+    "zhtw": "Q.讀取",
+    "th": "โหลดด่วน",
+    "ru": "Быстрая загрузка",
+    "ar": "عرض.سريع",
+    "vi": "Tải nhanh"
+  },
+  "Menu": {
+    "en": "Menu",
+    "es": "Menú",
+    "zhcn": "主选单",
+    "zhtw": "主選單",
+    "th": "เมนู",
+    "ru": "Меню",
+    "ar": "القائمة",
+    "vi": "Menu"
+  },
+  "Start": {
+    "en": "Start",
+    "es": "Comenzar",
+    "zhcn": "开始游戏",
+    "zhtw": "開始遊戲",
+    "th": "เริ่ม",
+    "ru": "Начать",
+    "ar": "البدأ",
+    "vi": "Bắt đầu"
+  },
+  "Load": {
+    "en": "Load",
+    "es": "Cargar",
+    "zhcn": "读取游戏",
+    "zhtw": "讀取",
+    "th": "โหลด",
+    "ru": "Быстрая загрузка",
+    "ar": "التحميل",
+    "vi": "Tải"
+  },
+  "Options": {
+    "en": "Options",
+    "es": "Opciones",
+    "zhcn": "设置",
+    "zhtw": "設定",
+    "th": "ตั้งค่า",
+    "ru": "Настройки",
+    "ar": "الخيارات",
+    "vi": "Tùy chọn"
+  },
+  "Extras": {
+    "en": "Extras",
+    "es": "Extras",
+    "zhcn": "其他",
+    "zhtw": "其他",
+    "th": "ฉากเพิ่มเติม",
+    "ru": "Дополнительно",
+    "ar": "الإضافات",
+    "vi": "Mở rộng"
+  },
+  "End Replay": {
+    "en": "End Replay",
+    "es": "Finiquitar",
+    "zhcn": "结束回放",
+    "zhtw": "結束回放",
+    "th": "ปิดรีเพลย์",
+    "ru": "Завершить повтор",
+    "ar": "إنهاء الإعادة",
+    "vi": "Kết thúc phát lại"
+  },
+  "Main Menu": {
+    "en": "Main Menu",
+    "es": "Menú",
+    "zhcn": "标题界面",
+    "zhtw": "標題畫面",
+    "th": "เมนู",
+    "ru": "Главное меню",
+    "ar": "القائمة الرئيسية",
+    "vi": "Menu chính"
+  },
+  "About": {
+    "en": "About",
+    "es": "Acerca de",
+    "zhcn": "游戏积分",
+    "zhtw": "關於",
+    "th": "เกี่ยวกับ",
+    "ru": "Об игре",
+    "ar": "حول",
+    "vi": "Thông tin"
+  },
+  "Help": {
+    "en": "Help",
+    "es": "Ayuda",
+    "zhcn": "帮助",
+    "zhtw": "説明",
+    "th": "ช่วยเหลือ",
+    "ru": "Помощь",
+    "ar": "مساعدة",
+    "vi": "Trợ giúp"
+  },
+  "Protag-kun": {
+    "en": "Protag-kun",
+    "es": "???",
+    "zhcn": "???",
+    "zhtw": "???",
+    "th": "พระเอกคุง",
+    "ru": "Герой-кун",
+    "ar": "البطل-كن",
+    "vi": "Protag-kun"
+  },
+  "Quit": {
+    "en": "Quit",
+    "es": "Salir",
+    "zhcn": "退出",
+    "zhtw": "離開",
+    "th": "ออก",
+    "ru": "Выйти",
+    "ar": "الخروج",
+    "vi": "Thoát"
+  },
+  "{font=gui/font/fa.ttf}{/font} Return": {
+    "en": "{font=gui/font/fa.ttf}{/font} Return",
+    "es": "{font=gui/font/fa.ttf}{/font} Volver",
+    "zhcn": "{font=gui/font/fa.ttf}{/font} 返回",
+    "zhtw": "{font=gui/font/fa.ttf}{/font} 返回",
+    "th": "กลับ",
+    "ru": "Вернуться",
+    "ar": "خروج",
+    "vi": "{font=gui/font/fa.ttf}{/font} Quay lại"
+  },
+  "Return": {
+    "en": "Return",
+    "es": "Volver",
+    "zhcn": "返回",
+    "zhtw": "返回",
+    "th": "กลับ",
+    "ru": "Вернуться",
+    "ar": "خروج",
+    "vi": "Quay lại"
+  },
+  "Page {}": {
+    "en": "Page {}",
+    "es": "Página {}",
+    "zhcn": "第 {} 页",
+    "zhtw": "第 {} 页",
+    "th": "หน้าที่ {}",
+    "ru": "Страница {}",
+    "ar": "صفحة {}",
+    "vi": "Trang {}"
+  },
+  "Automatic saves": {
+    "en": "Automatic saves",
+    "es": "Grabación automática",
+    "zhcn": "自动存档",
+    "zhtw": "自動存檔",
+    "th": "เซฟออโต้",
+    "ru": "Автосохранения",
+    "ar": "الحفظ التلقائي",
+    "vi": "Tự động lưu"
+  },
+  "Quick saves": {
+    "en": "Quick saves",
+    "es": "Grabación rápida",
+    "zhcn": "快速存档",
+    "zhtw": "快速存檔",
+    "th": "เซฟด่วน",
+    "ru": "Быстрые сохранения",
+    "ar": "عمليات الحفظ السريعة",
+    "vi": "Lưu nhanh"
+  },
+  "empty slot": {
+    "en": "empty slot",
+    "es": "vacío",
+    "zhcn": "空存档位",
+    "zhtw": "空存檔位",
+    "th": "ช่องว่าง",
+    "ru": "пустой слот",
+    "ar": "خانةٌ فارغةٌ",
+    "vi": "ô trống"
+  },
+  "Display": {
+    "en": "Display",
+    "es": "Pantalla",
+    "zhcn": "显示",
+    "zhtw": "顯示",
+    "th": "การแสดงผล:",
+    "ru": "Экран",
+    "ar": "العرض",
+    "vi": "Hiển thị"
+  },
+  "Window": {
+    "en": "Window",
+    "es": "Ventana",
+    "zhcn": "窗口",
+    "zhtw": "視窗",
+    "th": "โหมด Window",
+    "ru": "Оконный режим",
+    "ar": "نافذة",
+    "vi": "Cửa sổ"
+  },
+  "Fullscreen": {
+    "en": "Fullscreen",
+    "es": "Pant. completa",
+    "zhcn": "全屏",
+    "zhtw": "全螢幕",
+    "th": "โหมดเต็มจอ",
+    "ru": "Полный экран",
+    "ar": "شاشة كاملة",
+    "vi": "Toàn màn hình"
+  },
+  "Aspect Ratio": {
+    "en": "Aspect Ratio",
+    "es": "Relación de Aspecto",
+    "zhcn": "显示比例",
+    "zhtw": "長寬比",
+    "th": "อัตราส่วนภาพ",
+    "ru": "Соотношение\nсторон",
+    "ar": "نسبة العرض إلى الإرتفاع",
+    "vi": "Tỷ lệ khung hình"
+  },
+  "Face Animation": {
+    "en": "Face Animation",
+    "es": "Animacion Facial",
+    "zhcn": "面部动态",
+    "zhtw": "人臉動畫",
+    "th": "อนิเมชันใบหน้า",
+    "ru": "Анимация лица",
+    "ar": "تعابير الوجه",
+    "vi": "Hoạt ảnh khuôn mặt"
+  },
+  "X-Ray Shots": {
+    "en": "X-Ray Shots",
+    "es": "Fotos de X-Ray",
+    "zhcn": "上帝视角",
+    "zhtw": "上帝視角",
+    "th": "ภาพเอ็กซเรย์",
+    "ru": "X-Ray-сцены",
+    "ar": "لقطات الأشعة السينية",
+    "vi": "Ảnh X-Ray"
+  },
+  "Enable": {
+    "en": "Enable",
+    "es": "Activar",
+    "zhcn": "启用",
+    "zhtw": "俾啟用",
+    "th": "เปิด",
+    "ru": "Включить",
+    "ar": "تفعيل",
+    "vi": "Bật"
+  },
+  "Disable": {
+    "en": "Disable",
+    "es": "Desactivar",
+    "zhcn": "禁用",
+    "zhtw": "禁用",
+    "th": "ปิด",
+    "ru": "Отключить",
+    "ar": "إلغاء تفعيل",
+    "vi": "Tắt"
+  },
+  "Left": {
+    "en": "Left",
+    "es": "Izquierda",
+    "zhcn": "左侧",
+    "zhtw": "左側",
+    "th": "ซ้าย",
+    "ru": "Лево",
+    "ar": "يسار",
+    "vi": "Trái"
+  },
+  "Right": {
+    "en": "Right",
+    "es": "Derecha",
+    "zhcn": "右侧",
+    "zhtw": "右側",
+    "th": "ขวา",
+    "ru": "Право",
+    "ar": "يمين",
+    "vi": "Phải"
+  },
+  "Change Name:": {
+    "en": "Change Name:",
+    "es": "Cambiar Nombre:",
+    "zhcn": "更改名字：",
+    "zhtw": "更改名字:",
+    "th": "เปลี่ยนชื่อ",
+    "ru": "Сменить имя:",
+    "ar": "تغيير الأسم:",
+    "vi": "Đổi tên:"
+  },
+  "Text Speed": {
+    "en": "Text Speed",
+    "es": "Veloc. del texto",
+    "zhcn": "文字速度",
+    "zhtw": "文字速度",
+    "th": "ความเร็วตัวอักษร",
+    "ru": "Скорость\nтекста",
+    "ar": "سرعة النص",
+    "vi": "Tốc độ văn bản"
+  },
+  "Textbox Opacity": {
+    "en": "Textbox Opacity",
+    "es": "Opacidad",
+    "zhcn": "对话框透明度",
+    "zhtw": "對話框透明度",
+    "th": "ความเข้มตัวอักษร",
+    "ru": "Прозрачность\nокна текста",
+    "ar": "شفافية مربع النص",
+    "vi": "Độ mờ hộp thoại"
+  },
+  "Auto-Mode Delay": {
+    "en": "Auto-Mode Delay",
+    "es": "Veloc. auto-avance",
+    "zhcn": "自动前进时间",
+    "zhtw": "自動前進時間",
+    "th": "ออโต้โหมด ดีเลย์",
+    "ru": "Задержка\nавто-режима",
+    "ar": "تأخير الوضع التلقائي",
+    "vi": "Độ trễ chế độ tự động"
+  },
+  "[auto_delay_display] Seconds": {
+    "en": "[auto_delay_display] Seconds",
+    "es": "[auto_delay_display] Sec.",
+    "zhcn": "[auto_delay_display] 秒",
+    "zhtw": "[auto_delay_display] 秒",
+    "th": "[auto_delay_display]วินาที",
+    "ru": "[auto_delay_display]Секунды",
+    "ar": "الثواني[auto_delay_display]",
+    "vi": "[auto_delay_display] Giây"
+  },
+  "Wait for Voice:": {
+    "en": "Wait for Voice:",
+    "es": "Espera la voz:",
+    "zhcn": "等待声音:",
+    "zhtw": "等待聲音:",
+    "th": "การรอเสียง",
+    "ru": "Ожидать\nозвучку",
+    "ar": "انتظر للصوت",
+    "vi": "Đợi giọng nói:"
+  },
+  "Music Volume": {
+    "en": "Music Volume",
+    "es": "Volumen música",
+    "zhcn": "{font=gui/font/fa.ttf}{/font} 音乐音量",
+    "zhtw": "{font=gui/font/fa.ttf}{/font} 音樂音量",
+    "th": "ระดับเสียงเพลง",
+    "ru": "Громкость\nмузыки",
+    "ar": "مستوى الموسيقى",
+    "vi": "Âm lượng nhạc"
+  },
+  "Sound Volume": {
+    "en": "Sound Volume",
+    "es": "Volumen sonido",
+    "zhcn": "{font=gui/font/fa.ttf}{/font} 音效音量",
+    "zhtw": "{font=gui/font/fa.ttf}{/font} 音效音量",
+    "th": "ระดับเสียง",
+    "ru": "Громкость\nзвуков",
+    "ar": "مستوى الصوت",
+    "vi": "Âm lượng hiệu ứng"
+  },
+  "Test": {
+    "en": "Test",
+    "es": "Prueba",
+    "zhcn": "测试",
+    "zhtw": "測試",
+    "th": "ทดสอบ",
+    "ru": "Тест",
+    "ar": "تجريب",
+    "vi": "Kiểm tra"
+  },
+  "{i}Sexy{/i} Sound Volume": {
+    "en": "{i}Sexy{/i} Sound Volume",
+    "es": "Volumen sonido {i}Sexy{/i}",
+    "zhcn": "{i}Sexy{/i} 音效音量",
+    "zhtw": "{i}Sexy{/i} 音效音量",
+    "th": "ระดับเสียง",
+    "ru": "Громкость\nэротических звуков",
+    "ar": "مستوى المؤثرات الصوتية المثيرة",
+    "vi": "Âm lượng {i}Sexy{/i}"
+  },
+  "Loop": {
+    "en": "Loop",
+    "es": "Loop",
+    "zhcn": "重播",
+    "zhtw": "重播",
+    "th": "วนซ้ำ",
+    "ru": "Зацикливание",
+    "ar": "تكرار",
+    "vi": "Lặp lại"
+  },
+  "Don't Loop": {
+    "en": "Don't Loop",
+    "es": "No Loop",
+    "zhcn": "不用重播",
+    "zhtw": "不用重播",
+    "th": "วนซ้ำ",
+    "ru": "Без зацикливания",
+    "ar": "عدم التكرار",
+    "vi": "Không lặp lại"
+  },
+  "Voice Volume": {
+    "en": "Voice Volume",
+    "es": "Volumen voz",
+    "zhcn": "{font=gui/font/fa.ttf}{/font} 语音音量",
+    "zhtw": "{font=gui/font/fa.ttf}{/font} 語音音量",
+    "th": "ระดับเสียงพูด",
+    "ru": "Громкость\nголоса",
+    "ar": "مستوى الصوت",
+    "vi": "Âm lượng giọng nói"
+  },
+  "Voice Overrun:": {
+    "en": "Voice Overrun:",
+    "es": "Volumen voz:",
+    "zhcn": "声音溢出:",
+    "zhtw": "聲音溢出:",
+    "th": "เสียงเกินบทพูด",
+    "ru": "Наложение\nреплик",
+    "ar": "تداخل الصوت",
+    "vi": "Ghi đè giọng nói:"
+  },
+  "Mute All": {
+    "en": "Mute All",
+    "es": "Silencia todo",
+    "zhcn": "全部静音",
+    "zhtw": "全部靜音",
+    "th": "ปิดเสียงทั้งหมด",
+    "ru": "Отключить всё",
+    "ar": "كتم الجميع",
+    "vi": "Tắt tiếng tất cả"
+  },
+  "The dialogue history is empty.": {
+    "en": "The dialogue history is empty.",
+    "es": "El historial está vacío.",
+    "zhcn": "对话历史记录为空。",
+    "zhtw": "對話歷史記錄為空。",
+    "th": "ไม่มีบันทึกของบทสนทนา",
+    "ru": "История диалогов пуста.",
+    "ar": "سجل الحوار الفارغ",
+    "vi": "Lịch sử hội thoại trống."
+  },
+  "Yes": {
+    "en": "Yes",
+    "es": "Sí",
+    "zhcn": "{font=gui/font/SourceHanSansSC-Medium.otf}确定{/font}",
+    "zhtw": "是",
+    "th": "ใช่",
+    "ru": "Да",
+    "ar": "نعم",
+    "vi": "Có"
+  },
+  "No": {
+    "en": "No",
+    "es": "No",
+    "zhcn": "{font=gui/font/SourceHanSansSC-Medium.otf}取消{/font}",
+    "zhtw": "否",
+    "th": "ไม่",
+    "ru": "Нет",
+    "ar": "لا",
+    "vi": "Không"
+  },
+  "Skipping": {
+    "en": "Skipping",
+    "es": "Saltando",
+    "zhcn": "正在快进",
+    "zhtw": "Skipping",
+    "th": "???",
+    "ru": "Пропуск",
+    "ar": "تخطي",
+    "vi": "Đang bỏ qua"
+  },
+  "Keyboard": {
+    "en": "Keyboard",
+    "es": "{font=gui/font/fa.ttf}{/font} Teclado",
+    "zhcn": "键盘",
+    "zhtw": "鍵盤",
+    "th": "คีย์บอร์ด",
+    "ru": "{font=gui/font/fa.ttf}{/font} Клавиатура",
+    "ar": "لوحة المفاتيح",
+    "vi": "Bàn phím"
+  },
+  "Mouse": {
+    "en": "Mouse",
+    "es": "{font=gui/font/fa.ttf}{/font} Ratón",
+    "zhcn": "鼠标",
+    "zhtw": "鼠標",
+    "th": "เมาส์",
+    "ru": "{font=gui/font/fa.ttf}{/font} Мышь",
+    "ar": "الفأرة",
+    "vi": "Chuột"
+  },
+  "Gamepad": {
+    "en": "Gamepad",
+    "es": "{font=gui/font/fa.ttf}{/font} Mando",
+    "zhcn": "手柄",
+    "zhtw": "手柄",
+    "th": "Steam Deck/Gamepad",
+    "ru": "Геймпад",
+    "ar": "جهاز الستيم/يد التحكم",
+    "vi": "Tay cầm"
+  },
+  "Enter": {
+    "en": "Enter",
+    "es": "Enter",
+    "zhcn": "Enter",
+    "zhtw": "Enter",
+    "th": "ปุ่ม Enter",
+    "ru": "Enter",
+    "ar": "إدخال",
+    "vi": "Enter"
+  },
+  "Advances dialogue and activates the interface.": {
+    "en": "Advances dialogue and activates the interface.",
+    "es": "Avanza el diálogo y activa la interfaz.",
+    "zhcn": "推进对话并激活界面。",
+    "zhtw": "推進對話並激活界面。",
+    "th": "เร่งบทพูดและเปิดปิดอินเตอร์เฟส",
+    "ru": "Продвигает диалог и активирует интерфейс.",
+    "ar": "تجاوز الحوار وتفعيل الواجهة.",
+    "vi": "Tiếp tục hội thoại và kích hoạt giao diện."
+  },
+  "Space": {
+    "en": "Space",
+    "es": "Espacio",
+    "zhcn": "空格",
+    "zhtw": "空格",
+    "th": "Space",
+    "ru": "Пробел",
+    "ar": "مسافة",
+    "vi": "Space"
+  },
+  "Advances dialogue without selecting choices.": {
+    "en": "Advances dialogue without selecting choices.",
+    "es": "Avanza el dilogo sin seleccionar opciones.",
+    "zhcn": "推进对话但不激活选项。",
+    "zhtw": "推進對話但不激活選項。",
+    "th": "เร่งบทพูดโดยข้ามตัวเลือก",
+    "ru": "Продвигает диалог без выбора вариантов.",
+    "ar": "تجاوز الحوار بدون إختيار الخيارات.",
+    "vi": "Tiếp tục hội thoại mà không chọn lựa chọn."
+  },
+  "Arrow Keys": {
+    "en": "Arrow Keys",
+    "es": "Teclas de flecha",
+    "zhcn": "方向键",
+    "zhtw": "方向鍵",
+    "th": "ปุ่มลูกศร",
+    "ru": "Клавиши со\nстрелками",
+    "ar": "مفاتيح الأسهم",
+    "vi": "Phím mũi tên"
+  },
+  "Navigate the interface.": {
+    "en": "Navigate the interface.",
+    "es": "Navega la interfaz.",
+    "zhcn": "导航界面。",
+    "zhtw": "導航界面。",
+    "th": "การนำทางในอินเตอร์เฟซ",
+    "ru": "Навигация по интерфейсу.",
+    "ar": "التنقل في الواجهة",
+    "vi": "Điều hướng giao diện."
+  },
+  "Escape": {
+    "en": "Escape",
+    "es": "Escape",
+    "zhcn": "Esc",
+    "zhtw": "Esc",
+    "th": "ปุ่ม Esc",
+    "ru": "Escape",
+    "ar": "إلغاء",
+    "vi": "Escape"
+  },
+  "Accesses the game menu.": {
+    "en": "Accesses the game menu.",
+    "es": "Accede al menú del juego.",
+    "zhcn": "访问游戏菜单。",
+    "zhtw": "訪問遊戲菜單。",
+    "th": "เข้าถึงเมนูเกม",
+    "ru": "Открывает меню игры.",
+    "ar": "الدحول إلى قائمة اللعبة.",
+    "vi": "Truy cập menu trò chơi."
+  },
+  "Ctrl": {
+    "en": "Ctrl",
+    "es": "Ctrl",
+    "zhcn": "Ctrl",
+    "zhtw": "Ctrl",
+    "th": "ปุ่ม Ctrl",
+    "ru": "Ctrl",
+    "ar": "مفتاح التحكم (مفتاح الكونترول)",
+    "vi": "Ctrl"
+  },
+  "Skips dialogue while held down.": {
+    "en": "Skips dialogue while held down.",
+    "es": "Salta el diálogo mientras se presiona.",
+    "zhcn": "按住时快进对话。",
+    "zhtw": "按住時快進對話。",
+    "th": "ข้ามบทพูดเมื่อกดค้าง",
+    "ru": "Пропуск диалогов при удержании.",
+    "ar": "تخطي الحوار أثناء الضغط المستمر",
+    "vi": "Bỏ qua hội thoại khi đang giữ phím."
+  },
+  "Tab": {
+    "en": "Tab",
+    "es": "Tabulador",
+    "zhcn": "Tab",
+    "zhtw": "Tab",
+    "th": "ปุ่ม Tab",
+    "ru": "Tab",
+    "ar": "جدولة (مفتاح تاب)",
+    "vi": "Tab"
+  },
+  "Toggles dialogue skipping.": {
+    "en": "Toggles dialogue skipping.",
+    "es": "Activa/desactiva el salto de diálogo.",
+    "zhcn": "切换对话快进。",
+    "zhtw": "切換對話快進。",
+    "th": "เปิด/ปิด สำหัรบข้ามบทสนทนา",
+    "ru": "Включает/выключает пропуск диалогов.",
+    "ar": "تفعيل/إلغاء تخطي الحوار",
+    "vi": "Bật/tắt chế độ bỏ qua hội thoại."
+  },
+  "Page Up": {
+    "en": "Page Up",
+    "es": "Av. pág.",
+    "zhcn": "Page Up",
+    "zhtw": "Page Up",
+    "th": "ปุ่ม Page Up",
+    "ru": "Page Up",
+    "ar": "الصعود بالصفحة للأعلى",
+    "vi": "Page Up"
+  },
+  "Rolls back to earlier dialogue.": {
+    "en": "Rolls back to earlier dialogue.",
+    "es": "Retrocede al diálogo anterior.",
+    "zhcn": "回退至先前的对话。",
+    "zhtw": "回退至先前的對話。",
+    "th": "ย้อนกลับไปยังบทสนทนาก่อนหน้า",
+    "ru": "Возврат к предыдущим репликам.",
+    "ar": "العودة للحوار السابق",
+    "vi": "Cuộn ngược lại hội thoại trước đó."
+  },
+  "Page Down": {
+    "en": "Page Down",
+    "es": "Re. pág.",
+    "zhcn": "Page Down",
+    "zhtw": "Page Down",
+    "th": "ปุ่ม Page Down",
+    "ru": "Page Down",
+    "ar": "الهبوط بالصفحة للأسفل",
+    "vi": "Page Down"
+  },
+  "Rolls forward to later dialogue.": {
+    "en": "Rolls forward to later dialogue.",
+    "es": "Avanza hacia el diálogo siguiente.",
+    "zhcn": "向前至之后的对话。",
+    "zhtw": "向前至之後的對話。",
+    "th": "เลื่อนกลับไปยังบทสนทนาข้างหน้า",
+    "ru": "Переход к последующим репликам.",
+    "ar": "التقدم للحوار التالي",
+    "vi": "Cuộn tới hội thoại sau đó."
+  },
+  "Hides the user interface.": {
+    "en": "Hides the user interface.",
+    "es": "Oculta la interfaz.",
+    "zhcn": "隐藏用户界面。",
+    "zhtw": "隱藏用戶界面。",
+    "th": "ซ่อนหน้าอินเตอร์เฟส",
+    "ru": "Скрывает интерфейс.",
+    "ar": "إخفاء القوائم والأزرار من الشاشة.",
+    "vi": "Ẩn giao diện người dùng."
+  },
+  "Takes a screenshot.": {
+    "en": "Takes a screenshot.",
+    "es": "Captura la pantalla.",
+    "zhcn": "截图。",
+    "zhtw": "截圖。",
+    "th": "จับภาพหน้าจอ",
+    "ru": "Делает скриншот.",
+    "ar": "أخذ لقطة شاشة",
+    "vi": "Chụp ảnh màn hình."
+  },
+  "Toggles assistive {a=https://www.renpy.org/l/voicing}self-voicing{/a}.": {
+    "en": "Toggles assistive {a=https://www.renpy.org/l/voicing}self-voicing{/a}.",
+    "es": "Activa/desactiva la asistencia por {a=https://www.renpy.org/l/voicing}voz-automática{/a}.",
+    "zhcn": "切换辅助{a=https://www.renpy.org/l/voicing}自动朗读{/a}。",
+    "zhtw": "切換輔助 {a=https://www.renpy.org/l/voicing}自動朗讀{/a}。",
+    "th": "เปิด/ปิด ฟังก์ชันช่วยเหลือ",
+    "ru": "Включает вспомогательную {a=https://www.renpy.org/l/voicing}самоозвучку{/a}.",
+    "ar": "تفعيل/إلغاء خاصية المساعدة {a=https://www.renpy.org/l/voicing}النطق الذاتي{/a}.",
+    "vi": "Bật/tắt tính năng hỗ trợ {a=https://www.renpy.org/l/voicing}tự đọc{/a}."
+  },
+  "Left Click": {
+    "en": "Left Click",
+    "es": "Clic izquierdo",
+    "zhcn": "左键点击",
+    "zhtw": "左鍵點擊",
+    "th": "คลิกซ้าย",
+    "ru": "Левая\nкнопка мыши",
+    "ar": "نقرة بالزر الأيسر",
+    "vi": "Chuột trái"
+  },
+  "Middle Click": {
+    "en": "Middle Click",
+    "es": "Clic medio",
+    "zhcn": "中键点击",
+    "zhtw": "中鍵點擊",
+    "th": "คลิกตรงกลาง",
+    "ru": "Средняя\nкнопка мыши",
+    "ar": "نقرز بالزر الأوسط",
+    "vi": "Chuột giữa"
+  },
+  "Right Click": {
+    "en": "Right Click",
+    "es": "Clic derecho",
+    "zhcn": "右键点击",
+    "zhtw": "右鍵點擊",
+    "th": "คลิกขวา",
+    "ru": "Правая\nкнопка мыши",
+    "ar": "نقرة بالزر الأيمن",
+    "vi": "Chuột phải"
+  },
+  "Mouse Wheel Up\nClick Rollback Side": {
+    "en": "Mouse Wheel Up\nClick Rollback Side",
+    "es": "Rueda del ratón arriba\nClic en lado de retroceso",
+    "zhcn": "鼠标滚轮上\n点击回退操作区",
+    "zhtw": "鼠標滾輪上\n點擊回退操作區",
+    "th": "เลื่อนวงล้อเม้าขึ้น\nคลิกที่ปุ่มข้างเพื่อย้อนกลับ",
+    "ru": "Колёсико\nмыши вверх\nКлик по\nстороне отката",
+    "ar": "عجلة الماوس للأعلى\nانقر على الجانب للرجوع",
+    "vi": "Lăn chuột lên\nNhấp vào cạnh để cuộn ngược"
+  },
+  "Mouse Wheel Down": {
+    "en": "Mouse Wheel Down",
+    "es": "Rueda del ratón abajo",
+    "zhcn": "鼠标滚轮下",
+    "zhtw": "鼠標滾輪下",
+    "th": "เลื่อนวงล้อเม้าลง",
+    "ru": "Колёсико\nмыши вниз",
+    "ar": "عجلة الماوس للأسفل",
+    "vi": "Lăn chuột xuống"
+  },
+  "{font=gui/font/fa.ttf}{/font} General": {
+    "en": "{font=gui/font/fa.ttf}{/font} General",
+    "es": "{font=gui/font/fa.ttf}{/font} General",
+    "zhcn": "{font=gui/font/fa.ttf}{/font} 一般",
+    "zhtw": "{font=gui/font/fa.ttf}{/font} 一般",
+    "th": "ทั่วไป",
+    "ru": "{font=gui/font/fa.ttf}{/font} Общие",
+    "ar": "عام",
+    "vi": "{font=gui/font/fa.ttf}{/font} Chung"
+  },
+  "{font=gui/font/fa.ttf}{/font} Text/Audio": {
+    "en": "{font=gui/font/fa.ttf}{/font} Text/Audio",
+    "es": "{font=gui/font/fa.ttf}{/font} Texto/Audio",
+    "zhcn": "{font=gui/font/fa.ttf}{/font} 文字/語音",
+    "zhtw": "{font=gui/font/fa.ttf}{/font} 文字/語音",
+    "th": "ตัวอักษร/เสียง",
+    "ru": "{font=gui/font/fa.ttf}{/font} Текст / Аудио",
+    "ar": "النص/الصوت",
+    "vi": "{font=gui/font/fa.ttf}{/font} Văn bản/Âm thanh"
+  },
+  "Peeing Scenes": {
+    "en": "Peeing Scenes",
+    "es": "Escenas de Pis",
+    "zhcn": "撒尿声",
+    "zhtw": "撒尿聲",
+    "th": "ฉากที่มีการฉี่",
+    "ru": "Сцены мочеиспускания",
+    "ar": "مشاهد التبول",
+    "vi": "Cảnh tiểu tiện"
+  },
+  "<": {
+    "en": "<",
+    "es": "<",
+    "zhcn": "{font=gui/font/fa.ttf}{/font}",
+    "zhtw": "{font=gui/font/fa.ttf}{/font}",
+    "th": "<",
+    "ru": "<",
+    "ar": "<",
+    "vi": "<"
+  },
+  ">": {
+    "en": ">",
+    "es": ">",
+    "zhcn": "{font=gui/font/fa.ttf}{/font}",
+    "zhtw": "{font=gui/font/fa.ttf}{/font}",
+    "th": ">",
+    "ru": ">",
+    "ar": ">",
+    "vi": ">"
+  },
+  "Side Image": {
+    "en": "Side Image",
+    "es": "Imagen Lateral",
+    "zhcn": "ภาพด้านข้าง",
+    "zhtw": "Боковой портрет",
+    "th": "ภาพด้านข้าง",
+    "ru": "Боковой портрет",
+    "ar": "صورة جانبية",
+    "vi": "Hình ảnh bên"
+  },
+  "Instant": {
+    "en": "Instant",
+    "es": "Instant",
+    "zhcn": "Instant",
+    "zhtw": "Instant",
+    "th": "ทันที",
+    "ru": "Мгновенно",
+    "ar": "سرعة الحوار",
+    "vi": "Tức thì"
+  },
+  "Original Release By": {
+    "en": "Original Release By",
+    "es": "Original Release By",
+    "zhcn": "原始版本开发者",
+    "zhtw": "原始版本開發者",
+    "th": "ต้นฉบับโดย",
+    "ru": "Оригинальный релиз от",
+    "ar": "الإصدار الأصلي أُطلق من قِبل",
+    "vi": "Phát hành gốc bởi"
+  },
+  "Developed & Published By": {
+    "en": "Developed & Published By",
+    "es": "Developed & Published By",
+    "zhcn": "开发和发布者",
+    "zhtw": "開發和發布者",
+    "th": "พัฒนาและเผยแพร่โดย",
+    "ru": "Разработано и издано",
+    "ar": "طُورت ونُشِرت من قِبل",
+    "vi": "Phát triển & Phát hành bởi"
+  },
+  "Language:": {
+    "en": "Language:",
+    "es": "Lenguaje:",
+    "zhcn": "语言:",
+    "zhtw": "語言:",
+    "th": "ภาษา:",
+    "ru": "Язык текста:",
+    "ar": "اللغة:",
+    "vi": "Ngôn ngữ:"
+  },
+  "Display:": {
+    "en": "Display:",
+    "es": "Pantalla:",
+    "zhcn": "显示:",
+    "zhtw": "顯示:",
+    "th": "การแสดงผล:",
+    "ru": "Экран:",
+    "ar": "العرض:",
+    "vi": "Hiển thị:"
+  },
+  "Aspect Ratio:": {
+    "en": "Aspect Ratio:",
+    "es": "Relación de Aspecto:",
+    "zhcn": "显示比例:",
+    "zhtw": "長寬比:",
+    "th": "อัตราส่วนภาพ",
+    "ru": "Соотношение\nсторон:",
+    "ar": "معدل التناسب(نسبة الأبعاد)",
+    "vi": "Tỷ lệ khung hình:"
+  },
+  "Face Animation:": {
+    "en": "Face Animation:",
+    "es": "Animación Facial:",
+    "zhcn": "面部动态:",
+    "zhtw": "面部動態:",
+    "th": "อนิเมชันใบหน้า",
+    "ru": "Анимация лица:",
+    "ar": "أنميشن الوجه:",
+    "vi": "Hoạt ảnh khuôn mặt:"
+  },
+  "X-Ray Shots:": {
+    "en": "X-Ray Shots:",
+    "es": "Imágenes de Rayos X:",
+    "zhcn": "上帝视角:",
+    "zhtw": "上帝視角:",
+    "th": "ภาพเอ็กซเรย์",
+    "ru": "X-Ray-сцены:",
+    "ar": "لقطات الأشعة السينية:",
+    "vi": "Cảnh X-Ray:"
+  },
+  "Peeing Scenes:": {
+    "en": "Peeing Scenes:",
+    "es": "Escenas de Orina:",
+    "zhcn": "撒尿声:",
+    "zhtw": "撒尿聲:",
+    "th": "ฉากที่มีการฉี่",
+    "ru": "Сцены мочеиспускания:",
+    "ar": "مشاهد التبول:",
+    "vi": "Cảnh tiểu tiện:"
+  },
+  "Skip:": {
+    "en": "Skip:",
+    "es": "Saltar:",
+    "zhcn": "快进:",
+    "zhtw": "略過:",
+    "th": "ข้าม:",
+    "ru": "Пропуск:",
+    "ar": "تخطي:",
+    "vi": "Bỏ qua:"
+  },
+  "Character Zoom": {
+    "en": "Character Zoom",
+    "es": "Distancia del Personaje",
+    "zhcn": "角色缩放",
+    "zhtw": "角色缩放",
+    "th": "ซูมตัวละคร",
+    "ru": "Приближение\nперсонажа",
+    "ar": "تقريب الشخصية",
+    "vi": "Phóng to nhân vật"
+  },
+  "Hide Textbox": {
+    "en": "Hide Textbox",
+    "es": "Ocultar diálogo",
+    "zhcn": "隐藏对话框透",
+    "zhtw": "隱藏對話框透",
+    "th": "ซ่อนกล่องข้อความ",
+    "ru": "Скрыть окно текста",
+    "ar": "إخفاء صندوق النص",
+    "vi": "Ẩn hộp thoại"
+  },
+  "Show Textbox": {
+    "en": "Show Textbox",
+    "es": "Mostrar diálogo",
+    "zhcn": "显示对话框透",
+    "zhtw": "揭示對話框透",
+    "th": "แสดงกล่องข้อความ",
+    "ru": "Показать окно текста",
+    "ar": "إظهار صندوق النص",
+    "vi": "Hiện hộp thoại"
+  },
+  "Hide Sprite Controls": {
+    "en": "Hide Sprite Controls",
+    "es": "Ocultar controles",
+    "zhcn": "隐藏主选单",
+    "zhtw": "隱藏主選單",
+    "th": "ซ่อนการควบคุมสไปรท์",
+    "ru": "Скрыть элементы персонажей",
+    "ar": "إخفاء أدوات التحكم بالشخصية",
+    "vi": "Ẩn điều khiển nhân vật"
+  },
+  "Show Sprite Controls": {
+    "en": "Show Sprite Controls",
+    "es": "Mostrar controles",
+    "zhcn": "显示主选单",
+    "zhtw": "揭示主選單",
+    "th": "แสดงการควบคุมสไปรท์",
+    "ru": "Показать элементы персонажей",
+    "ar": "إظهار أدوات التحكم بالشخصية",
+    "vi": "Hiện điều khiển nhân vật"
+  },
+  "Text Language:": {
+    "en": "Text Language:",
+    "es": "Idioma del Texto",
+    "zhcn": "???",
+    "zhtw": "???",
+    "th": "???",
+    "ru": "Язык текста:",
+    "ar": "لغة النص:",
+    "vi": "Ngôn ngữ văn bản:"
+  },
+  "Voice Language:": {
+    "en": "Voice Language:",
+    "es": "Idioma de Voces",
+    "zhcn": "语音语言",
+    "zhtw": "語音語言",
+    "th": "เสียงพากย์",
+    "ru": "Язык озвучки:",
+    "ar": "لغة الصوت:",
+    "vi": "Ngôn ngữ lồng tiếng:"
+  },
+  "Japanese": {
+    "en": "Japanese",
+    "es": "Japonés",
+    "zhcn": "日语",
+    "zhtw": "日語",
+    "th": "ญี่ปุ่น",
+    "ru": "Японский",
+    "ar": "اليابانية",
+    "vi": "Tiếng Nhật"
+  },
+  "Side Image:": {
+    "en": "Side Image:",
+    "es": "Imagen Lateral:",
+    "zhcn": "对话框头象:",
+    "zhtw": "對話框頭像:",
+    "th": "ภาพด้านข้าง",
+    "ru": "Боковой портрет:",
+    "ar": "الصورة الجانبية:",
+    "vi": "Ảnh bên:"
+  },
+  "Rollback Side:": {
+    "en": "Rollback Side:",
+    "es": "Lado de Retroceso:",
+    "zhcn": "回退控制区:",
+    "zhtw": "回退控制區:",
+    "th": "ด้านย้อนกลับ",
+    "ru": "Сторона отката:",
+    "ar": "جانب الرجوع للخلف:",
+    "vi": "Ảnh bên khi cuộn lại:"
+  },
+  "Classic": {
+    "en": "Classic",
+    "es": "Efectos clásicos",
+    "zhcn": "经典音效",
+    "zhtw": "經典音效",
+    "th": "คลาสสิค",
+    "ru": "Классические звуки",
+    "ar": "تقليدي",
+    "vi": "Cổ điển"
+  },
+  "HentAudio": {
+    "en": "HentAudio",
+    "es": "HentAudio",
+    "zhcn": "HentAudio",
+    "zhtw": "HentAudio",
+    "th": "HentAudio",
+    "ru": "ХентЗвуки",
+    "ar": "صوت هنتاي",
+    "vi": "HentAudio"
+  },
+  "Second Language: ": {
+    "en": "Second Language: ",
+    "es": "???",
+    "zhcn": "???",
+    "zhtw": "???",
+    "th": "???",
+    "ru": "???",
+    "ar": "None",
+    "vi": "Ngôn ngữ thứ hai:"
+  },
+  "Press Enter to confirm.": {
+    "en": "Press Enter to confirm.",
+    "es": "Press Enter to confirm.",
+    "zhcn": "Press Enter to confirm.",
+    "zhtw": "Press Enter to confirm.",
+    "th": "Press Enter to confirm.",
+    "ru": "Press Enter to confirm.",
+    "ar": "إضغط على الإدخال للتأكيد.",
+    "vi": "Nhấn Enter để xác nhận."
+  },
+  "Gallery": {
+    "en": "Gallery",
+    "es": "Galería",
+    "zhcn": "图库",
+    "zhtw": "畫廊",
+    "th": "แกลเลอรี",
+    "ru": "Галерея",
+    "ar": "المعرض",
+    "vi": "Thư viện ảnh"
+  },
+  "Chapters": {
+    "en": "Chapters",
+    "es": "Capítulos",
+    "zhcn": "选择章节",
+    "zhtw": "選擇章節",
+    "th": "บทที่",
+    "ru": "Главы",
+    "ar": "الفصول",
+    "vi": "Chương"
+  },
+  "H-Scenes": {
+    "en": "H-Scenes",
+    "es": "Escenas-H",
+    "zhcn": "H图鉴赏",
+    "zhtw": "H圖鑑賞",
+    "th": "ฉาก H",
+    "ru": "Х-сцены",
+    "ar": "مشاهدة هنتاي",
+    "vi": "Cảnh H"
+  },
+  "Reset Achievements": {
+    "en": "Reset Achievements",
+    "es": "Reestablecer Logros",
+    "zhcn": "重设成就",
+    "zhtw": "重設成就",
+    "th": "รีเซ็ตความสำเร็จ",
+    "ru": "Сбросить достижения",
+    "ar": "إعادة ضبط الإنجازات",
+    "vi": "Đặt lại thành tựu"
+  },
+  "Scene Studio": {
+    "en": "Scene Studio",
+    "es": "Modo Estudio",
+    "zhcn": "场景编辑器",
+    "zhtw": "場景編輯器",
+    "th": "สตูดิโอฉาก",
+    "ru": "Студия сцен",
+    "ar": "إستيديو المشَاهِد",
+    "vi": "Studio cảnh"
+  },
+  "Please select your preferred language.": {
+    "en": "Please select your preferred language.",
+    "es": "???",
+    "zhcn": "???",
+    "zhtw": "???",
+    "th": "???",
+    "ru": "???",
+    "ar": "يرجى إختيار لغتك المفضلة.",
+    "vi": "Vui lòng chọn ngôn ngữ ưa thích của bạn."
+  },
+  "English": {
+    "en": "English",
+    "es": "English",
+    "zhcn": "English",
+    "zhtw": "English",
+    "th": "English",
+    "ru": "English",
+    "ar": "English",
+    "vi": "Tiếng Anh"
+  },
+  "简体中文": {
+    "en": "简体中文",
+    "es": "简体中文",
+    "zhcn": "简体中文",
+    "zhtw": "简体中文",
+    "th": "简体中文",
+    "ru": "简体中文",
+    "ar": "简体中文",
+    "vi": "Tiếng Trung giản thể"
+  },
+  "繁體中文": {
+    "en": "繁體中文",
+    "es": "繁體中文",
+    "zhcn": "繁體中文",
+    "zhtw": "繁體中文",
+    "th": "繁體中文",
+    "ru": "繁體中文",
+    "ar": "繁體中文",
+    "vi": "Tiếng Trung phồn thể"
+  },
+  "Español": {
+    "en": "Español",
+    "es": "Español",
+    "zhcn": "Español",
+    "zhtw": "Español",
+    "th": "Español",
+    "ru": "Español",
+    "ar": "Español",
+    "vi": "Tiếng Tây Ban Nha"
+  },
+  "Thai": {
+    "en": "Thai",
+    "es": "Thai",
+    "zhcn": "Thai",
+    "zhtw": "Thai",
+    "th": "Thai",
+    "ru": "Thai",
+    "ar": "Thai",
+    "vi": "Tiếng Thái"
+  },
+  "Russian": {
+    "en": "Russian",
+    "es": "Russian",
+    "zhcn": "Russian",
+    "zhtw": "Russian",
+    "th": "Russian",
+    "ru": "Russian",
+    "ar": "???",
+    "vi": "Tiếng Nga"
+  },
+  "{m}English": {
+    "en": "{m}English",
+    "es": "English",
+    "zhcn": "English",
+    "zhtw": "English",
+    "th": "English",
+    "ru": "English",
+    "ar": "الإنجليزية",
+    "vi": "{m}Tiếng Anh"
+  },
+  "{m}简体中文": {
+    "en": "{m}简体中文",
+    "es": "简体中文",
+    "zhcn": "简体中文",
+    "zhtw": "简体中文",
+    "th": "简体中文",
+    "ru": "简体中文",
+    "ar": "الصينية المبسطة",
+    "vi": "{m}Tiếng Trung giản thể"
+  },
+  "{m}繁體中文": {
+    "en": "{m}繁體中文",
+    "es": "繁體中文",
+    "zhcn": "繁體中文",
+    "zhtw": "繁體中文",
+    "th": "繁體中文",
+    "ru": "繁體中文",
+    "ar": "الصينية التقليدية",
+    "vi": "{m}Tiếng Trung phồn thể"
+  },
+  "{m}Español": {
+    "en": "{m}Español",
+    "es": "Español",
+    "zhcn": "Español",
+    "zhtw": "Español",
+    "th": "Español",
+    "ru": "Español",
+    "ar": "الإسبانية",
+    "vi": "{m}Tiếng Tây Ban Nha"
+  },
+  "{m}Thai": {
+    "en": "{m}Thai",
+    "es": "Thai",
+    "zhcn": "Thai",
+    "zhtw": "Thai",
+    "th": "Thai",
+    "ru": "Thai",
+    "ar": "التايلاندية",
+    "vi": "{m}Tiếng Thái"
+  },
+  "Please select your preferred language for text.": {
+    "en": "Please select your preferred language for text.",
+    "es": "???",
+    "zhcn": "???",
+    "zhtw": "???",
+    "th": "???",
+    "ru": "???",
+    "ar": "يرجى إختيار لغتك المفضلة للنصوص.",
+    "vi": "Vui lòng chọn ngôn ngữ ưa thích cho văn bản."
+  },
+  "Please select your preferred language for voices.": {
+    "en": "Please select your preferred language for voices.",
+    "es": "Por favor seleccione su idioma preferido para las voces",
+    "zhcn": "请选择语音语言，請選擇語音語言",
+    "zhtw": "請選擇語音語言",
+    "th": "เสียงพากย์",
+    "ru": "???",
+    "ar": "يرجى اختيار لغتك المفضلة للأصوات.",
+    "vi": "Vui lòng chọn ngôn ngữ ưa thích cho lồng tiếng."
+  },
+  "CLICK HERE TO ACKNOWLEDGE AND CONTINUE": {
+    "en": "CLICK HERE TO ACKNOWLEDGE AND CONTINUE",
+    "es": "CLIC PARA RECONOCER Y CONTINUAR",
+    "zhcn": "单击确认并继续",
+    "zhtw": "單擊確認並繼續",
+    "th": "คลิกที่นี่เพื่อยืนยันและดำเนินการต่อ",
+    "ru": "НАЖМИТЕ ЗДЕСЬ, ЧТОБЫ ПОДТВЕРДИТЬ И ПРОДОЛЖИТЬ",
+    "ar": "إضغط هنا للموافقة والمتابعة",
+    "vi": "NHẤN VÀO ĐÂY ĐỂ XÁC NHẬN VÀ TIẾP TỤC"
+  },
+  "Disclaimer": {
+    "en": "Disclaimer",
+    "es": "???",
+    "zhcn": "???",
+    "zhtw": "???",
+    "th": "???",
+    "ru": "???",
+    "ar": "إخلاء المسؤولية",
+    "vi": "Tuyên bố miễn trừ trách nhiệm"
+  },
+  "This game may contain fictional, artistic and purely fantasy portrayals of acts of sexual nature, and as such, you must be of legal age pursuant to your applicable jurisdiction’s laws. All Characters Described and Visually Represented in this game are adults, over 18 years of age, and no actual, nor identifiable minor was used in the production of this game. No character is based on any minor (real or fictitious).": {
+    "en": "This game may contain fictional, artistic and purely fantasy portrayals of acts of sexual nature, and as such, you must be of legal age pursuant to your applicable jurisdiction’s laws. All Characters Described and Visually Represented in this game are adults, over 18 years of age, and no actual, nor identifiable minor was used in the production of this game. No character is based on any minor (real or fictitious).",
+    "es": "???",
+    "zhcn": "???",
+    "zhtw": "???",
+    "th": "???",
+    "ru": "???",
+    "ar": "قد تحتوي هذه اللعبة على مشاهد خيالية وفنية من محض الخيال لأفعالٍ ذات طبيعة جنسية، ولذلك، يجب أن تكون بالغاً وفقاً لقوانين بلدك. جميع الشخصيات الموصوفة والممثلة بصرياً في هذه اللعبة بالغة، وتزيد أعمارها عن الثمانية عشر عاماً، ولم يتم استخدام أي قاصر حقيقي أو يمكن التعرف عليه في إنتاج هذه اللعبة. لا تستند أي شخصية إلى أي قاصر (حقيقي أو خيالي).",
+    "vi": "Trò chơi này có thể chứa các mô tả hư cấu, nghệ thuật và thuần túy giả tưởng về các hành vi có tính chất tình dục, và vì vậy, bạn phải đủ tuổi hợp pháp theo luật pháp tại khu vực tài phán của bạn. Tất cả các nhân vật được mô tả và thể hiện trực quan trong trò chơi này đều là người lớn, trên 18 tuổi, và không có trẻ vị thành niên thực tế hoặc có thể nhận dạng được nào được sử dụng trong quá trình sản xuất trò chơi này. Không có nhân vật nào dựa trên bất kỳ trẻ vị thành niên nào (có thật hoặc hư cấu)."
+  },
+  "Any and All similarities to any actual person (living or deceased) are purely of coincidental nature and are not intended.": {
+    "en": "Any and All similarities to any actual person (living or deceased) are purely of coincidental nature and are not intended.",
+    "es": "???",
+    "zhcn": "???",
+    "zhtw": "???",
+    "th": "???",
+    "ru": "???",
+    "ar": "إن أي تشابه مع أي شخص حقيقي (حي أو ميت) هو محض صدفة وليس مقصوداً.",
+    "vi": "Bất kỳ và tất cả sự tương đồng với bất kỳ người thực nào (đang sống hoặc đã khuất) đều hoàn toàn là ngẫu nhiên và không có chủ đích."
+  },
+  "This game may contain content you may find offensive or objectionable. Content in this game does not reflect the views of Cherry Kiss Games Inc. & its related entities or any of the game's designers, programmers, developers, publishers, promoters and sales partners or Cherry Kiss Games Inc. and should not be inferred.": {
+    "en": "This game may contain content you may find offensive or objectionable. Content in this game does not reflect the views of Cherry Kiss Games Inc. & its related entities or any of the game's designers, programmers, developers, publishers, promoters and sales partners or Cherry Kiss Games Inc. and should not be inferred.",
+    "es": "???",
+    "zhcn": "???",
+    "zhtw": "???",
+    "th": "???",
+    "ru": "???",
+    "ar": "قد تحتوي هذه اللعبة على محتوى قد تجده مسيئاً أو غير لائق. لا يعكس محتوى هذه اللعبة آراء شركة \"Cherry Kiss Games Inc\" والكيانات التابعة لها، أو أياً من مصممي اللعبة أو مبرمجيها أو مطوريها أو ناشريها أو مروجيها أو شركاء مبيعاتها، ولا ينبغي إستنتاج ذلك.",
+    "vi": "Trò chơi này có thể chứa nội dung mà bạn có thể thấy phản cảm hoặc không phù hợp. Nội dung trong trò chơi này không phản ánh quan điểm của Cherry Kiss Games Inc. và các đơn vị liên quan hoặc bất kỳ nhà thiết kế, lập trình viên, nhà phát triển, nhà phát hành, nhà quảng bá và đối tác bán hàng nào của trò chơi hoặc Cherry Kiss Games Inc. và không nên được suy diễn như vậy."
+  },
+  "H-Scene [item]": {
+    "en": "H-Scene [item]",
+    "es": "Escene-H [item]",
+    "zhcn": "H图-[item]",
+    "zhtw": "H图-[item]",
+    "th": "ฉาก H ฉากที่ [item]",
+    "ru": "Х-Сцена [item]",
+    "ar": "المشهد الإباحي الأول[item]",
+    "vi": "Cảnh H [item]"
+  },
+  "Chapter 1": {
+    "en": "Chapter 1",
+    "es": "Capítulo 1",
+    "zhcn": "1",
+    "zhtw": "1",
+    "th": "บทที่ 1",
+    "ru": "Глава  1",
+    "ar": "الفصل الأول1",
+    "vi": "Chương 1"
+  },
+  "Chapter [item]": {
+    "en": "Chapter [item]",
+    "es": "Capítulo [item]",
+    "zhcn": "[item]",
+    "zhtw": "[item]",
+    "th": "บทที่ [item]",
+    "ru": "Глава [item]",
+    "ar": "الفصل الأول[item]",
+    "vi": "Chương [item]"
+  },
+  "Background": {
+    "en": "Background",
+    "es": "Fondo",
+    "zhcn": "背景",
+    "zhtw": "背景",
+    "th": "ฉากหลัง",
+    "ru": "Фон",
+    "ar": "الخلفية",
+    "vi": "Nền"
+  },
+  "Music": {
+    "en": "Music",
+    "es": "Música",
+    "zhcn": "音乐",
+    "zhtw": "音樂",
+    "th": "เพลง",
+    "ru": "Музыка",
+    "ar": "الموسيقى",
+    "vi": "Âm nhạc"
+  },
+  "Pause": {
+    "en": "Pause",
+    "es": "Pausa",
+    "zhcn": "暂停",
+    "zhtw": "暫停",
+    "th": "หยุดชั่วคราว",
+    "ru": "Пауза",
+    "ar": "إيقاف مؤقت",
+    "vi": "Tạm dừng"
+  },
+  "Character": {
+    "en": "Character",
+    "es": "Personaje",
+    "zhcn": "角色",
+    "zhtw": "角色",
+    "th": "ตัวละคร",
+    "ru": "Персонаж",
+    "ar": "الشخصية",
+    "vi": "Nhân vật"
+  },
+  "Outfit": {
+    "en": "Outfit",
+    "es": "Conjunto",
+    "zhcn": "服装",
+    "zhtw": "服裝",
+    "th": "ชุดเสื้อผ้า",
+    "ru": "Наряд",
+    "ar": "اللباس-الزي",
+    "vi": "Trang phục"
+  },
+  "Expression": {
+    "en": "Expression",
+    "es": "Expresión",
+    "zhcn": "表情",
+    "zhtw": "表情",
+    "th": "สีหน้าความรู้สึก",
+    "ru": "Выражение лица",
+    "ar": "التعبير",
+    "vi": "Biểu cảm"
+  },
+  "Prompt": {
+    "en": "Prompt",
+    "es": "Agregar",
+    "zhcn": "提示",
+    "zhtw": "提示",
+    "th": "แสดงฉาก",
+    "ru": "Подсказка",
+    "ar": "التوجيه",
+    "vi": "Lời nhắc"
+  },
+  "Welcome to the Scene Studio.": {
+    "en": "Welcome to the Scene Studio.",
+    "es": "Bienvenido al Modo Estudio.",
+    "zhcn": "欢迎来到场景工作室",
+    "zhtw": "歡迎來到場景工作室",
+    "th": "ยินดีต้อนรับเข้าสู่สตูดิโอสำหรับการจัดฉาก",
+    "ru": "Добро пожаловать в Студию сцен.",
+    "ar": "أهلاً وسهلاً في استيديو المشهد.",
+    "vi": "Chào mừng đến với Studio cảnh."
+  },
+  "Enter new name:": {
+    "en": "Enter new name:",
+    "es": "Cambiar nombre:",
+    "zhcn": "輸入新名稱:",
+    "zhtw": "輸入新名稱:",
+    "th": "โปรดกรอกชื่อใหม่",
+    "ru": "Введите новое имя:",
+    "ar": "أدخل  الأسم الجديد:",
+    "vi": "Nhập tên mới:"
+  },
+  "Self-voicing disabled.": {
+    "en": "Self-voicing disabled.",
+    "es": "Voz automática desactivada.",
+    "zhcn": "自动朗读已关闭。",
+    "zhtw": "Self-voicing disabled.",
+    "th": "ปิดการอ่านออกเสียงด้วยตัวเอง",
+    "ru": "Самоозвучка отключена.",
+    "ar": "تعطيل القراءة الذاتية.",
+    "vi": "Đã tắt tự động đọc."
+  },
+  "Clipboard voicing enabled.": {
+    "en": "Clipboard voicing enabled.",
+    "es": "Portapapeles a voz' activado. ",
+    "zhcn": "剪贴板朗读已开启。",
+    "zhtw": "Clipboard voicing enabled.",
+    "th": "เปิดการอ่านออกเสียงจากคลิปบอร์ด",
+    "ru": "Озвучивание буфера обмена включено.",
+    "ar": "تفعيل القراءة الصوتية للحافظة.",
+    "vi": "Đã bật đọc clipboard."
+  },
+  "Self-voicing enabled.": {
+    "en": "Self-voicing enabled.",
+    "es": "Voz automática activada. ",
+    "zhcn": "自动朗读已开启。",
+    "zhtw": "Self-voicing enabled. ",
+    "th": "เปิดการอ่านออกเสียงด้วยตัวเอง",
+    "ru": "Самоозвучка включена.",
+    "ar": "تفعيل القراءة الذاتية.",
+    "vi": "Đã bật tự động đọc."
+  },
+  "Default": {
+    "en": "Default",
+    "es": "por Defecto",
+    "zhcn": "Default",
+    "zhtw": "Default",
+    "th": "ค่าเริ่มต้น",
+    "ru": "По умолчанию",
+    "ar": "الوضع الإفتراضي",
+    "vi": "Mặc định"
+  },
+  "Reset": {
+    "en": "Reset",
+    "es": "Reiniciar",
+    "zhcn": "Reset",
+    "zhtw": "Reset",
+    "th": "รีเซ็ท",
+    "ru": "Сбросить",
+    "ar": "إعادة الضبط",
+    "vi": "Đặt lại"
+  },
+  "Self-Voicing": {
+    "en": "Self-Voicing",
+    "es": "Voz-automática",
+    "zhcn": "Self-Voicing",
+    "zhtw": "Self-Voicing",
+    "th": "การอ่านออกเสียงด้วยตัวเอง",
+    "ru": "Самоозвучка",
+    "ar": "القراءة الذاتية",
+    "vi": "Tự động đọc"
+  },
+  "Off": {
+    "en": "Off",
+    "es": "Apagado",
+    "zhcn": "Off",
+    "zhtw": "Off",
+    "th": "ปิด",
+    "ru": "Выкл.",
+    "ar": "إيقاف",
+    "vi": "Tắt"
+  },
+  "{#weekday}Monday": {
+    "en": "{#weekday}Monday",
+    "es": "Lunes",
+    "zhcn": "{#weekday}星期一",
+    "zhtw": "{#weekday}Monday",
+    "th": "{#weekday}วันจันทร์",
+    "ru": "{#weekday}Понедельник",
+    "ar": "{#أيام الأسبوع}الإثنين",
+    "vi": "{#weekday}Thứ Hai"
+  },
+  "{#weekday}Tuesday": {
+    "en": "{#weekday}Tuesday",
+    "es": "Martes",
+    "zhcn": "{#weekday}星期二",
+    "zhtw": "{#weekday}Tuesday",
+    "th": "{#weekday}วันอังคาร",
+    "ru": "{#weekday}Вторник",
+    "ar": "{#أيام الأسبوع}الثلاثاء",
+    "vi": "{#weekday}Thứ Ba"
+  },
+  "{#weekday}Wednesday": {
+    "en": "{#weekday}Wednesday",
+    "es": "Miércoles",
+    "zhcn": "{#weekday}星期三",
+    "zhtw": "{#weekday}Wednesday",
+    "th": "{#weekday}วันพุธ",
+    "ru": "{#weekday}Среда",
+    "ar": "{#أيام الأسبوع}الأربعاء",
+    "vi": "{#weekday}Thứ Tư"
+  },
+  "{#weekday}Thursday": {
+    "en": "{#weekday}Thursday",
+    "es": "Jueves",
+    "zhcn": "{#weekday}星期四",
+    "zhtw": "{#weekday}Thursday",
+    "th": "{#weekday}วันพฤหัสบดี",
+    "ru": "{#weekday}Четверг",
+    "ar": "{#أيام الأسبوع}الخميس",
+    "vi": "{#weekday}Thứ Năm"
+  },
+  "{#weekday}Friday": {
+    "en": "{#weekday}Friday",
+    "es": "Viernes",
+    "zhcn": "{#weekday}星期五",
+    "zhtw": "{#weekday}Friday",
+    "th": "{#weekday}วันศุกร์",
+    "ru": "{#weekday}Пятница",
+    "ar": "{#أيام الأسبوع}الجمعة",
+    "vi": "{#weekday}Thứ Sáu"
+  },
+  "{#weekday}Saturday": {
+    "en": "{#weekday}Saturday",
+    "es": "Sábado",
+    "zhcn": "{#weekday}星期六",
+    "zhtw": "{#weekday}Saturday",
+    "th": "{#weekday}วันเสาร์",
+    "ru": "{#weekday}Суббота",
+    "ar": "{#أيام الأسبوع}السبت",
+    "vi": "{#weekday}Thứ Bảy"
+  },
+  "{#weekday}Sunday": {
+    "en": "{#weekday}Sunday",
+    "es": "Domingo",
+    "zhcn": "{#weekday}星期日",
+    "zhtw": "{#weekday}Sunday",
+    "th": "{#weekday}วันอาทิตย์",
+    "ru": "{#weekday}Воскресенье",
+    "ar": "{#أيام الأسبوع}الأحد",
+    "vi": "{#weekday}Chủ Nhật"
+  },
+  "{#weekday_short}Mon": {
+    "en": "{#weekday_short}Mon",
+    "es": "Lun.",
+    "zhcn": "{#weekday_short}周一",
+    "zhtw": "{#weekday_short}Mon",
+    "th": "{#weekday_short}จันทร์",
+    "ru": "{#weekday_short}ПН",
+    "ar": "{#إختصار_أيام-لأسبوع}الإثنين",
+    "vi": "{#weekday_short}Thứ 2"
+  },
+  "{#weekday_short}Tue": {
+    "en": "{#weekday_short}Tue",
+    "es": "Mar.",
+    "zhcn": "{#weekday_short}周二",
+    "zhtw": "{#weekday_short}Tue",
+    "th": "{#weekday_short}อังคาร",
+    "ru": "{#weekday_short}ВТ",
+    "ar": "{#إختصار_أيام-لأسبوع}الثلاثاء",
+    "vi": "{#weekday_short}Thứ 3"
+  },
+  "{#weekday_short}Wed": {
+    "en": "{#weekday_short}Wed",
+    "es": "Mié.",
+    "zhcn": "{#weekday_short}周三",
+    "zhtw": "{#weekday_short}Wed",
+    "th": "{#weekday_short}พุธ",
+    "ru": "{#weekday_short}СР",
+    "ar": "{#إختصار_أيام-لأسبوع}الأربعاء",
+    "vi": "{#weekday_short}Thứ 4"
+  },
+  "{#weekday_short}Thu": {
+    "en": "{#weekday_short}Thu",
+    "es": "Jue.",
+    "zhcn": "{#weekday_short}周四",
+    "zhtw": "{#weekday_short}Thu",
+    "th": "{#weekday_short}พฤหัส",
+    "ru": "{#weekday_short}ЧТ",
+    "ar": "{#إختصار_أيام-لأسبوع}الخميس",
+    "vi": "{#weekday_short}Thứ 5"
+  },
+  "{#weekday_short}Fri": {
+    "en": "{#weekday_short}Fri",
+    "es": "Vie.",
+    "zhcn": "{#weekday_short}周五",
+    "zhtw": "{#weekday_short}Fri",
+    "th": "{#weekday_short}ศุกร์",
+    "ru": "{#weekday_short}ПТ",
+    "ar": "{#إختصار_أيام-لأسبوع}الجمعة",
+    "vi": "{#weekday_short}Thứ 6"
+  },
+  "{#weekday_short}Sat": {
+    "en": "{#weekday_short}Sat",
+    "es": "Sab.",
+    "zhcn": "{#weekday_short}周六",
+    "zhtw": "{#weekday_short}Sat",
+    "th": "{#weekday_short}เสาร์",
+    "ru": "{#weekday_short}СБ",
+    "ar": "{#إختصار_أيام-لأسبوع}السبت",
+    "vi": "{#weekday_short}Thứ 7"
+  },
+  "{#weekday_short}Sun": {
+    "en": "{#weekday_short}Sun",
+    "es": "Dom.",
+    "zhcn": "{#weekday_short}周日",
+    "zhtw": "{#weekday_short}Sun",
+    "th": "{#weekday_short}อาทิตย์",
+    "ru": "{#weekday_short}ВС",
+    "ar": "{#إختصار_أيام-لأسبوع}الأحد",
+    "vi": "{#weekday_short}CN"
+  },
+  "{#month}January": {
+    "en": "{#month}January",
+    "es": "Enero",
+    "zhcn": "{#month}1月",
+    "zhtw": "{#month}January",
+    "th": "{#month}มกราคม",
+    "ru": "{#month}Январь",
+    "ar": "{#الشهر}كانو الثاني",
+    "vi": "{#month}Tháng Một"
+  },
+  "{#month}February": {
+    "en": "{#month}February",
+    "es": "Febrero",
+    "zhcn": "{#month}2月",
+    "zhtw": "{#month}February",
+    "th": "{#month}กุมภาพันธ์",
+    "ru": "{#month}Февраль",
+    "ar": "{#الشهر}شباط",
+    "vi": "{#month}Tháng Hai"
+  },
+  "{#month}March": {
+    "en": "{#month}March",
+    "es": "Marzo",
+    "zhcn": "{#month}3月",
+    "zhtw": "{#month}March",
+    "th": "{#month}มีนาคม",
+    "ru": "{#month}Март",
+    "ar": "{#الشهر}آذار",
+    "vi": "{#month}Tháng Ba"
+  },
+  "{#month}April": {
+    "en": "{#month}April",
+    "es": "Abril",
+    "zhcn": "{#month}4月",
+    "zhtw": "{#month}April",
+    "th": "{#month}เมษายน",
+    "ru": "{#month}Апрель",
+    "ar": "{#الشهر}نيسان",
+    "vi": "{#month}Tháng Tư"
+  },
+  "{#month}May": {
+    "en": "{#month}May",
+    "es": "Mayo",
+    "zhcn": "{#month}5月",
+    "zhtw": "{#month}May",
+    "th": "{#month}พฤษภาคม",
+    "ru": "{#month}Май",
+    "ar": "{#الشهر}آيار",
+    "vi": "{#month}Tháng Năm"
+  },
+  "{#month}June": {
+    "en": "{#month}June",
+    "es": "Junio",
+    "zhcn": "{#month}6月",
+    "zhtw": "{#month}June",
+    "th": "{#month}มิถุนายน",
+    "ru": "{#month}Июнь",
+    "ar": "{#الشهر}حزيران",
+    "vi": "{#month}Tháng Sáu"
+  },
+  "{#month}July": {
+    "en": "{#month}July",
+    "es": "Agosto",
+    "zhcn": "{#month}7月",
+    "zhtw": "{#month}July",
+    "th": "{#month}กรกฎาคม",
+    "ru": "{#month}Июль",
+    "ar": "{#الشهر}تموز",
+    "vi": "{#month}Tháng Bảy"
+  },
+  "{#month}August": {
+    "en": "{#month}August",
+    "es": "Septiembre",
+    "zhcn": "{#month}8月",
+    "zhtw": "{#month}August",
+    "th": "{#month}สิงหาคม",
+    "ru": "{#month}Август",
+    "ar": "{#الشهر}آب",
+    "vi": "{#month}Tháng Tám"
+  },
+  "{#month}September": {
+    "en": "{#month}September",
+    "es": "Septiembre",
+    "zhcn": "{#month}9月",
+    "zhtw": "{#month}September",
+    "th": "{#month}กันยายน",
+    "ru": "{#month}Сентябрь",
+    "ar": "{#الشهر}آيلول",
+    "vi": "{#month}Tháng Chín"
+  },
+  "{#month}October": {
+    "en": "{#month}October",
+    "es": "Octubre",
+    "zhcn": "{#month}10月",
+    "zhtw": "{#month}October",
+    "th": "{#month}ตุลาคม",
+    "ru": "{#month}Октябрь",
+    "ar": "{#الشهر}تشرين الأول",
+    "vi": "{#month}Tháng Mười"
+  },
+  "{#month}November": {
+    "en": "{#month}November",
+    "es": "Noviembre",
+    "zhcn": "{#month}11月",
+    "zhtw": "{#month}November",
+    "th": "{#month}พฤศจิกายน",
+    "ru": "{#month}Ноябрь",
+    "ar": "{#الشهر}تشرين الثاني",
+    "vi": "{#month}Tháng Mười Một"
+  },
+  "{#month}December": {
+    "en": "{#month}December",
+    "es": "Diciembre",
+    "zhcn": "{#month}12月",
+    "zhtw": "{#month}December",
+    "th": "{#month}ธันวาคม",
+    "ru": "{#month}Декабрь",
+    "ar": "{#الشهر}كانون الأول",
+    "vi": "{#month}Tháng Mười Hai"
+  },
+  "{#month_short}Jan": {
+    "en": "{#month_short}Jan",
+    "es": "Ene.",
+    "zhcn": "{#month_short}1月",
+    "zhtw": "{#month_short}Jan",
+    "th": "{#month_short}ม.ค.",
+    "ru": "{#month_short}Янв.",
+    "ar": "{#إختصار_الشهر}كانون الثاني",
+    "vi": "{#month_short}Thg 1"
+  },
+  "{#month_short}Feb": {
+    "en": "{#month_short}Feb",
+    "es": "Feb.",
+    "zhcn": "{#month_short}2月",
+    "zhtw": "{#month_short}Feb",
+    "th": "{#month_short}ก.พ.",
+    "ru": "{#month_short}Фев.",
+    "ar": "{#إختصار_الشهر}شباط",
+    "vi": "{#month_short}Thg 2"
+  },
+  "{#month_short}Mar": {
+    "en": "{#month_short}Mar",
+    "es": "Mar.",
+    "zhcn": "{#month_short}3月",
+    "zhtw": "{#month_short}Mar",
+    "th": "{#month_short}มี.ค.",
+    "ru": "{#month_short}Мар.",
+    "ar": "{#إختصار_الشهر}آذار",
+    "vi": "{#month_short}Thg 3"
+  },
+  "{#month_short}Apr": {
+    "en": "{#month_short}Apr",
+    "es": "Abr.",
+    "zhcn": "{#month_short}4月",
+    "zhtw": "{#month_short}Apr",
+    "th": "{#month_short}เม.ย.",
+    "ru": "{#month_short}Апр.",
+    "ar": "{#إختصار_الشهر}نيسان",
+    "vi": "{#month_short}Thg 4"
+  },
+  "{#month_short}May": {
+    "en": "{#month_short}May",
+    "es": "May.",
+    "zhcn": "{#month_short}5月",
+    "zhtw": "{#month_short}May",
+    "th": "{#month_short}พ.ค.",
+    "ru": "{#month_short}Май",
+    "ar": "{#إختصار_الشهر}آيار",
+    "vi": "{#month_short}Thg 5"
+  },
+  "{#month_short}Jun": {
+    "en": "{#month_short}Jun",
+    "es": "Jun.",
+    "zhcn": "{#month_short}6月",
+    "zhtw": "{#month_short}Jun",
+    "th": "{#month_short}มิ.ย.",
+    "ru": "{#month_short}Июн.",
+    "ar": "{#إختصار_الشهر}حزيران",
+    "vi": "{#month_short}Thg 6"
+  },
+  "{#month_short}Jul": {
+    "en": "{#month_short}Jul",
+    "es": "Jul.",
+    "zhcn": "{#month_short}7月",
+    "zhtw": "{#month_short}Jul",
+    "th": "{#month_short}ก.ค.",
+    "ru": "{#month_short}Июл.",
+    "ar": "{#إختصار_الشهر}تموز",
+    "vi": "{#month_short}Thg 7"
+  },
+  "{#month_short}Aug": {
+    "en": "{#month_short}Aug",
+    "es": "Ago.",
+    "zhcn": "{#month_short}8月",
+    "zhtw": "{#month_short}Aug",
+    "th": "{#month_short}ส.ค.",
+    "ru": "{#month_short}Авг.",
+    "ar": "{#إختصار_الشهر}آب",
+    "vi": "{#month_short}Thg 8"
+  },
+  "{#month_short}Sep": {
+    "en": "{#month_short}Sep",
+    "es": "Sep.",
+    "zhcn": "{#month_short}9月",
+    "zhtw": "{#month_short}Sep",
+    "th": "{#month_short}ก.ย.",
+    "ru": "{#month_short}Сен.",
+    "ar": "{#إختصار_الشهر}أيلول",
+    "vi": "{#month_short}Thg 9"
+  },
+  "{#month_short}Oct": {
+    "en": "{#month_short}Oct",
+    "es": "Oct.",
+    "zhcn": "{#month_short}10月",
+    "zhtw": "{#month_short}Oct",
+    "th": "{#month_short}ต.ค",
+    "ru": "{#month_short}Окт.",
+    "ar": "{#إختصار_الشهر}تشرين الأول",
+    "vi": "{#month_short}Thg 10"
+  },
+  "{#month_short}Nov": {
+    "en": "{#month_short}Nov",
+    "es": "Nov.",
+    "zhcn": "{#month_short}11月",
+    "zhtw": "{#month_short}Nov",
+    "th": "{#month_short}พ.ย.",
+    "ru": "{#month_short}Ноя.",
+    "ar": "{#إختصار_الشهر}تشرين الثاني",
+    "vi": "{#month_short}Thg 11"
+  },
+  "{#month_short}Dec": {
+    "en": "{#month_short}Dec",
+    "es": "Dic.",
+    "zhcn": "{#month_short}12月",
+    "zhtw": "{#month_short}Dec",
+    "th": "{#month_short}ธ.ค.",
+    "ru": "{#month_short}Дек.",
+    "ar": "{#إختصار_الشهر}كانون الأول",
+    "vi": "{#month_short}Tháng 12"
+  },
+  "Save slot %s: [text]": {
+    "en": "Save slot %s: [text]",
+    "es": "Grabar partida %s: [text]",
+    "zhcn": "保存存档 %s：[text]",
+    "zhtw": "Save slot %s: [text]",
+    "th": "ช่องบันทึก %s: [ตัวอักษร]",
+    "ru": "Сохранить слот %s: [text]",
+    "ar": "خانة الحفظ  %s: [نص]",
+    "vi": "Lưu vào ô %s: [text]"
+  },
+  "Load slot %s: [text]": {
+    "en": "Load slot %s: [text]",
+    "es": "Load slot %s: [text]",
+    "zhcn": "读取存档 %s：[text]",
+    "zhtw": "Load slot %s: [text]",
+    "th": "ช่องโหลด %s: [ตัวอักษร]",
+    "ru": "Загрузить слот %s: [text]",
+    "ar": "خانة التحميل  %s: [نص]",
+    "vi": "Tải từ ô %s: [text]"
+  },
+  "Delete slot [text]": {
+    "en": "Delete slot [text]",
+    "es": "Borrar partida [text]",
+    "zhcn": "删除存档 [text]",
+    "zhtw": "Delete slot [text]",
+    "th": "ลบช่อง [ตัวอักษร]",
+    "ru": "Удалить слот [text]",
+    "ar": "خانة الحذف  %s: [نص]",
+    "vi": "Xóa ô [text]"
+  },
+  "File page auto": {
+    "en": "File page auto",
+    "es": "Página grabado automático",
+    "zhcn": "自动存档页",
+    "zhtw": "File page auto",
+    "th": "หน้าคำสั่งไฟล์อัตโนมัติ",
+    "ru": "Страница автосохранений",
+    "ar": "صفحة الملف تلقائياً",
+    "vi": "Trang tệp tự động"
+  },
+  "File page quick": {
+    "en": "File page quick",
+    "es": "Página grabado rápido",
+    "zhcn": "快速存档页",
+    "zhtw": "File page quick",
+    "th": "หน้าคำสั่งไฟล์ด่วน",
+    "ru": "Страница быстрых сохранений",
+    "ar": "صفحة الملف سريعاً",
+    "vi": "Trang tệp nhanh"
+  },
+  "File page [text]": {
+    "en": "File page [text]",
+    "es": "Página grabación [text]",
+    "zhcn": "第 [text] 存档页",
+    "zhtw": "File page [text]",
+    "th": "หน้าคำสั่งไฟล์ [ตัวอักษร]",
+    "ru": "Страница сохранений [text]",
+    "ar": "صفحة الملف [نص]",
+    "vi": "Trang tệp [text]"
+  },
+  "Next file page.": {
+    "en": "Next file page.",
+    "es": "Página siguiente.",
+    "zhcn": "下一存档页。",
+    "zhtw": "Next file page.",
+    "th": "หน้าถัดไปของไฟล์",
+    "ru": "Следующая страница сохранений.",
+    "ar": "الملف التالي.",
+    "vi": "Trang tệp tiếp theo."
+  },
+  "Previous file page.": {
+    "en": "Previous file page.",
+    "es": "Página anterior.",
+    "zhcn": "上一存档页。",
+    "zhtw": "Previous file page.",
+    "th": "หน้าก่อนหน้าของไฟล์",
+    "ru": "Предыдущая страница сохранений.",
+    "ar": "الملف السابق.",
+    "vi": "Trang tệp trước đó."
+  },
+  "Quick save complete.": {
+    "en": "Quick save complete.",
+    "es": "Grabar rápido completo.",
+    "zhcn": "快速保存完成。",
+    "zhtw": "快速保存完成",
+    "th": "เซฟด่วนสำเร็จ",
+    "ru": "Быстрое сохранение выполнено.",
+    "ar": "إكتمل الحفظ السريع.",
+    "vi": "Lưu nhanh hoàn tất."
+  },
+  "Quick save.": {
+    "en": "Quick save.",
+    "es": "Grabar rápido.",
+    "zhcn": "快速保存。",
+    "zhtw": "Quick save.",
+    "th": "เซฟด่วน ",
+    "ru": "Быстрое сохранение.",
+    "ar": "الحفظ السريع.",
+    "vi": "Lưu nhanh."
+  },
+  "Quick load.": {
+    "en": "Quick load.",
+    "es": "Carga rápida.",
+    "zhcn": "快速读取。",
+    "zhtw": "Quick load.",
+    "th": "โหลดด่วน",
+    "ru": "Быстрая загрузка.",
+    "ar": "التحميل السريع.",
+    "vi": "Tải nhanh."
+  },
+  "Language [text]": {
+    "en": "Language [text]",
+    "es": "Idioma [text]",
+    "zhcn": "语言 [text]",
+    "zhtw": "Language [text]",
+    "th": "ภาษา [ตัวอักษร]",
+    "ru": "Язык [text]",
+    "ar": "اللغة [نص]",
+    "vi": "Ngôn ngữ [text]"
+  },
+  "Language": {
+    "en": "Language",
+    "es": "Idioma",
+    "zhcn": "语言",
+    "zhtw": "語言",
+    "th": "ภาษา:",
+    "ru": "Язык:",
+    "ar": "اللغة",
+    "vi": "Ngôn ngữ"
+  },
+  "Are you sure?": {
+    "en": "Are you sure?",
+    "es": "¿Seguro?",
+    "zhcn": "您确定吗？",
+    "zhtw": "是否確認？",
+    "th": "คุณแน่ใจหรือไม่?",
+    "ru": "Вы уверены?",
+    "ar": "هل أنت متأكد؟",
+    "vi": "Bạn có chắc không?"
+  },
+  "Are you sure you want to delete this save?": {
+    "en": "Are you sure you want to delete this save?",
+    "es": "¿Seguro que quieres borrar esta partida?",
+    "zhcn": "您确定要删除此存档吗？",
+    "zhtw": "您確定您要刪掉這份存檔嗎？",
+    "th": "คุณแน่ใจหรือไม่ที่จะลบเซฟช่องนี้?",
+    "ru": "Вы уверены, что хотите удалить это сохранение?",
+    "ar": "هل أنت متأكد من أنك تريد أن تحذف هذا الملف المحفوظ؟",
+    "vi": "Bạn có chắc muốn xóa tệp lưu này không?"
+  },
+  "Are you sure you want to overwrite your save?": {
+    "en": "Are you sure you want to overwrite your save?",
+    "es": "¿Seguro que quieres sobreescribir esta partida?",
+    "zhcn": "您确定要覆盖此存档吗？",
+    "zhtw": "您確定您要覆寫您的存檔？",
+    "th": "คุณแน่ใจหรือไม่ที่จะเซฟทับช่องนี้?",
+    "ru": "Вы уверены, что хотите перезаписать это сохранение?",
+    "ar": "هل أنت متأكد من رغبتك في استبدال ملف الحفظ الخاص بك؟",
+    "vi": "Bạn có chắc muốn ghi đè lên tệp lưu của mình không?"
+  },
+  "Loading will lose unsaved progress.\nAre you sure you want to do this?": {
+    "en": "Loading will lose unsaved progress.\nAre you sure you want to do this?",
+    "es": "Al cargar se perderá el progreso no guardado.\n¿Seguro que quieres hacer esto?",
+    "zhcn": "读取存档将会使未保存的进度丢失。\n您确定要继续吗？",
+    "zhtw": "載入將會失去所有未儲存的進度。\n您確定您要這麼做嗎？",
+    "th": "การโหลดจะทำให้ความคืบหน้าที่ไม่ได้เซฟหายไป \nต้องการที่จะโหลดหรือไม่?",
+    "ru": "При загрузке будут потеряны несохраненные данные.\nВы уверены, что хотите продолжить?",
+    "ar": "سيؤدي التحميل إلى فقدان التقدم غير المحفوظ.\nهل أنت متأكد من أنك تريد القيام بذلك؟",
+    "vi": "Tải dữ liệu sẽ làm mất tiến trình chưa lưu.\nBạn có chắc muốn thực hiện việc này không?"
+  },
+  "Are you sure you want to quit?": {
+    "en": "Are you sure you want to quit?",
+    "es": "¿Seguro que quieres salir?",
+    "zhcn": "您确定要退出吗？",
+    "zhtw": "您確定您要離開嗎？",
+    "th": "คุณแน่ใจหรือไม่ที่จะออกจากเกม?",
+    "ru": "Вы уверены, что хотите выйти?",
+    "ar": "هل أنت متأكد من أنك تريد الخروج؟",
+    "vi": "Bạn có chắc muốn thoát không?"
+  },
+  "Are you sure you want to return to the main menu?\nThis will lose unsaved progress.": {
+    "en": "Are you sure you want to return to the main menu?\nThis will lose unsaved progress.",
+    "es": "¿Seguro que quieres volver al menú principal?\nSe perderá el progreso no guardado.",
+    "zhcn": "您确定要返回到标题画面吗？\n此操作将会使未保存的进度丢失。",
+    "zhtw": "您確定您想回到標題畫面嗎？\n這將使您失去所有未儲存的進度。",
+    "th": "คุณแน่ใจหรือว่าต้องการจะกลับไปยังเมนูหลัก?\nการกระทำนี้จะทำให้ข้อมูลที่ยังไม่ได้บันทึกหายไป",
+    "ru": "Вы уверены, что хотите вернуться в главное меню?\nНесохраненный прогресс будет потерян.",
+    "ar": "هل أنت متأكد من رغبتك في العودة إلى القائمة الرئيسية؟\nسيؤدي هذا إلى فقدان التقدم الذي لم يتم حفظه.",
+    "vi": "Bạn có chắc muốn quay lại menu chính không?\nViệc này sẽ làm mất tiến trình chưa lưu."
+  },
+  "Are you sure you want to end the replay?": {
+    "en": "Are you sure you want to end the replay?",
+    "es": "¿Seguro que quieres finalizar la repetición?",
+    "zhcn": "您确定要结束回放吗？",
+    "zhtw": "Are you sure you want to end the replay?",
+    "th": "คุณแน่ใจหรือว่าต้องการจบการรีเพลย์?",
+    "ru": "Вы уверены, что хотите завершить повтор?",
+    "ar": "هل أنت متأكد من رغبتك في إنهاء الإعادة؟",
+    "vi": "Bạn có chắc muốn kết thúc phát lại không?"
+  },
+  "Are you sure you want to begin skipping?": {
+    "en": "Are you sure you want to begin skipping?",
+    "es": "¿Seguro que quieres empezar el modo salto?",
+    "zhcn": "您确定要开始快进吗？",
+    "zhtw": "是否確定開始略過？",
+    "th": "คุณแน่ใจหรือว่าต้องการที่จะเริ่มการข้าม?",
+    "ru": "Вы уверены, что хотите начать пропуск?",
+    "ar": "هل أنت متأكد من رغبتك في التخطي؟",
+    "vi": "Bạn có chắc muốn bắt đầu bỏ qua không?"
+  },
+  "Are you sure you want to skip to the next choice?": {
+    "en": "Are you sure you want to skip to the next choice?",
+    "es": "¿Seguro que quieres saltar hasta la próxima elección?",
+    "zhcn": "您确定要直接快进到下个选项吗？",
+    "zhtw": "是否確定跳到下一個選項？",
+    "th": "คุณแน่ใจหรือว่าต้องการข้ามไปยังตัวเลือกถัดไป?",
+    "ru": "Вы уверены, что хотите пропустить до следующего выбора?",
+    "ar": "هل أنت متأكد من رغبتك في التخطي إلى الخيار التالي؟",
+    "vi": "Bạn có chắc muốn bỏ qua đến lựa chọn tiếp theo không?"
+  },
+  "Are you sure you want to skip unseen dialogue to the next choice?": {
+    "en": "Are you sure you want to skip unseen dialogue to the next choice?",
+    "es": "¿Seguro que quieres saltar el texto no visto hasta la próxima elección?",
+    "zhcn": "您确定要跳过未读对话，直接快进到下个选项吗？",
+    "zhtw": "Are you sure you want to skip unseen dialogue to the next choice?",
+    "th": "คุณแน่ใจหรือว่าต้องการข้ามบทสนทนาที่ยังไม่เคยเห็นเพื่อไปยังตัวเลือกถัดไป?",
+    "ru": "Вы уверены, что хотите пропустить непрочитанный диалог до следующего выбора?",
+    "ar": "هل أنت متأكد من رغبتك في تخطي الحوار الغير مُشاهد والإنتقال إلى الخيار التالي؟",
+    "vi": "Bạn có chắc muốn bỏ qua các đoạn hội thoại chưa xem đến lựa chọn tiếp theo không?"
+  },
+  "Failed to save screenshot as %s.": {
+    "en": "Failed to save screenshot as %s.",
+    "es": "No se pudo salvar la captura de pantalla como %s.",
+    "zhcn": "截图保存到以下位置时失败：%s",
+    "zhtw": "Failed to save screenshot as %s",
+    "th": "ไม่สามารถเซฟภาพหน้าจอเป็น %s ได้",
+    "ru": "Не удалось сохранить скриншот как %s.",
+    "ar": "فشل في حفظ لقطة الشاشة كـ%s.",
+    "vi": "Không thể lưu ảnh chụp màn hình dưới dạng %s."
+  },
+  "Saved screenshot as %s.": {
+    "en": "Saved screenshot as %s.",
+    "es": "Captura de pantalla guardada como %s.",
+    "zhcn": "截图已保存到以下位置：%s",
+    "zhtw": "儲存螢幕截圖為 %s",
+    "th": "เซฟภาพหน้าจอเป็น %s แล้ว",
+    "ru": "Скриншот сохранен как %s.",
+    "ar": "تم حفظ لقطة الشاشة كـ%s",
+    "vi": "Đã lưu ảnh chụp màn hình dưới dạng %s."
+  },
+  "Text to display:": {
+    "en": "Text to display:",
+    "es": "Texto para mostrar:",
+    "zhcn": "要显示的文本",
+    "zhtw": "要顯示的文本",
+    "th": "ข้อความที่จะแสดง",
+    "ru": "Текст для отображения:",
+    "ar": "النص المراد عرضه:",
+    "vi": "Văn bản hiển thị:"
+  },
+  "{font=gui/font/fa.ttf}{/font} Keyboard": {
+    "en": "{font=gui/font/fa.ttf}{/font} Keyboard",
+    "es": "{font=gui/font/fa.ttf}{/font} Teclado",
+    "zhcn": "{font=gui/font/fa.ttf}{/font} 鍵盤",
+    "zhtw": "{font=gui/font/fa.ttf}{/font} 鍵盤",
+    "th": "คีย์บอร์ด",
+    "ru": "{font=gui/font/fa.ttf}{/font} Клавиатура",
+    "ar": "لوحة المفاتيح",
+    "vi": "{font=gui/font/fa.ttf}{/font} Bàn phím"
+  },
+  "{font=gui/font/fa.ttf}{/font} Mouse": {
+    "en": "{font=gui/font/fa.ttf}{/font} Mouse",
+    "es": "{font=gui/font/fa.ttf}{/font} Ratón",
+    "zhcn": "{font=gui/font/fa.ttf}{/font} 鼠標",
+    "zhtw": "{font=gui/font/fa.ttf}{/font} 鼠標",
+    "th": "เมาส์",
+    "ru": "{font=gui/font/fa.ttf}{/font} Мышь",
+    "ar": "الفأرة",
+    "vi": "{font=gui/font/fa.ttf}{/font} Chuột"
+  },
+  "Right Trigger\nA/Bottom Button": {
+    "en": "Right Trigger\nA/Bottom Button",
+    "es": "???",
+    "zhcn": "右扳機鍵\nA/底鍵",
+    "zhtw": "右扳機鍵\nA/底鍵",
+    "th": "ปุ่มขวา \nA/ ปุ่มล่าง",
+    "ru": "???",
+    "ar": "الزناد الأيمن\nA/الزر السفلي",
+    "vi": "Cò phải\nNút A/Dưới"
+  },
+  "Left Trigger\nLeft Shoulder": {
+    "en": "Left Trigger\nLeft Shoulder",
+    "es": "???",
+    "zhcn": "左扳機鍵\n左肩鍵",
+    "zhtw": "左扳機鍵\n左肩鍵",
+    "th": "ปุ่มซ้าย \n ปุ่ม L ซ้าย",
+    "ru": "???",
+    "ar": "الزناد الأيسر\nالزر الأعلى الأيسر",
+    "vi": "Cò trái\nVai trái"
+  },
+  "Right Shoulder": {
+    "en": "Right Shoulder",
+    "es": "???",
+    "zhcn": "右肩鍵",
+    "zhtw": "右肩鍵",
+    "th": "ปุ่ม R ขวา",
+    "ru": "???",
+    "ar": "الزر الأعلى الأيمن",
+    "vi": "Vai phải"
+  },
+  "D-Pad, Sticks": {
+    "en": "D-Pad, Sticks",
+    "es": "???",
+    "zhcn": "十字鍵，搖桿",
+    "zhtw": "十字鍵，搖桿",
+    "th": "D-Pad, Sticks",
+    "ru": "???",
+    "ar": "لوحة الإتجاهات، عصا التحكم",
+    "vi": "D-Pad, Cần gạt"
+  },
+  "Start, Guide": {
+    "en": "Start, Guide",
+    "es": "???",
+    "zhcn": "開始，嚮導",
+    "zhtw": "開始，嚮導",
+    "th": "เริ่ม, ไกด์แนะนำ",
+    "ru": "???",
+    "ar": "البداية، الدليل",
+    "vi": "Start, Guide"
+  },
+  "Y/Top Button": {
+    "en": "Y/Top Button",
+    "es": "???",
+    "zhcn": "Y/頂鍵",
+    "zhtw": "Y/頂鍵",
+    "th": "Y/ปุ่มบน",
+    "ru": "???",
+    "ar": "الزر الأعلى\\Y",
+    "vi": "Nút Y/Trên"
+  },
+  "Calibrate": {
+    "en": "Calibrate",
+    "es": "Selecciona mando para calibrar",
+    "zhcn": "校准",
+    "zhtw": "Calibrate",
+    "th": "ตั้งค่าเพิ่มเติม",
+    "ru": "???",
+    "ar": "فحص",
+    "vi": "Hiệu chỉnh"
+  },
+  "Thanks for playing!": {
+    "en": "Thanks for playing!",
+    "es": "¡Gracias por jugar!",
+    "zhcn": "感谢游玩！",
+    "zhtw": "感谢游玩！",
+    "th": "ขอบคุณที่เข้ามาเล่นนะ!",
+    "ru": "Спасибо за игру!",
+    "ar": "شكراً جزيلاً لكم على اللعب!",
+    "vi": "Cảm ơn bạn đã chơi!"
+  },
+  "Here you can change everything from the background to the character expression to create the perfect scene. You can even add a custom line of dialogue by clicking the \"Prompt\" button.": {
+    "en": "Here you can change everything from the background to the character expression to create the perfect scene. You can even add a custom line of dialogue by clicking the \"Prompt\" button.",
+    "es": "Aquí podrás cambiar todo, desde el fondo hasta las expresiones del personaje para crear la escena perfecta. Hasta puedes agregar una línea de diálogo personalizada haciendo clic en el botón -Agregar-",
+    "zhcn": "在这里您可以自定义背景/角色表情的以创建完美的场景。您甚至可以通过单击\\\"提示\\\"按钮添加自定义对话。",
+    "zhtw": "在這裡您可以自定義背景/角色表情的以創建完美的場景。您甚至可以通過單擊\\\"提示\\\"按鈕添加自定義對話。",
+    "th": "ที่นี่คุณสามารถเปลี่ยนแปลงทุกอย่างตั้งแต่พื้นหลังไปจนถึงการแสดงออกของตัวละครเพื่อสร้างฉากที่สมบูรณ์แบบ คุณยังสามารถเพิ่มบรรทัดบทสนทนาเองได้โดยการคลิกที่ปุ่ม \"แสดงฉาก\"",
+    "ru": "Здесь можно изменить все — от фона до выражения лица персонажа, чтобы создать идеальную сцену. Вы даже можете добавить собственную строку диалога, нажав кнопку «Подсказка».",
+    "ar": "هنا يمكنك تغيير كل شيئ إبتدائاً من الخلفية وحتى تعابير الشخصية لإنشاء المشهد المثالي. يمكنك حتى إضافة سطر حوار مخصص بالنقر على زر \"/التوجيه/\".",
+    "vi": "Tại đây bạn có thể thay đổi mọi thứ từ hình nền đến biểu cảm nhân vật để tạo ra khung cảnh hoàn hảo. Bạn thậm chí có thể thêm một dòng hội thoại tùy chỉnh bằng cách nhấp vào nút \"Prompt\"."
+  },
+  "{i}Sexy{/i} Sound Effects:": {
+    "en": "{i}Sexy{/i} Sound Effects:",
+    "es": "Efectos de sonido {i}Sexy{/i}:",
+    "zhcn": "性感音效:",
+    "zhtw": "性感音效:",
+    "th": "เสียงเอฟเฟกต์เซ็กซี่",
+    "ru": "Сексуальные\nзвуковые эффекты",
+    "ar": "{i}مثيرة{/i} مؤثرات صوتية",
+    "vi": "{i}Gợi cảm{/i} Hiệu ứng âm thanh:"
+  }
+}
