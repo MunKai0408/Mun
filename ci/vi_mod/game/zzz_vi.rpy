@@ -3,6 +3,18 @@
 # build_type_all), and pre-selects it on a fresh install so the game starts
 # in Vietnamese. All other languages remain selectable in-game.
 
+init -10 python:
+    # FIX (iOS crash): the author ships this build with proofing (developer)
+    # mode switched ON — 2_utils/proofing_tools/config_settings.rpy sets
+    # persistent.proofing_mode=True at init -50. In proofing mode,
+    # get_tl.load_lines() rewrites the JSON data files inside the app bundle
+    # at startup (get_tl.rpy line 61). The iOS app bundle is read-only, so
+    # the game dies with PermissionError before the title screen. Force
+    # proofing mode off here (init -10 runs after -50, before get_tl's
+    # init -9 startup code). This also removes the developer proofing
+    # overlay from the dialogue screen, as a release build should be.
+    persistent.proofing_mode = False
+
 init 1000 python:
     try:
         _vi_lan = lang_object(
