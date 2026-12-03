@@ -45,7 +45,7 @@ base64 -d "$ROOT/ci/fonts_b64/Dialog Regular.ttf.b64" > "$PROJ/game/gui/fonts/Di
 base64 -d "$ROOT/ci/fonts_b64/Lato-Regular.ttf.b64" > "$PROJ/game/gui/fonts/Lato-Regular.ttf"
 base64 -d "$ROOT/ci/fonts_b64/AtkinsonHyperlegible-Bold.ttf.b64" > "$PROJ/game/gui/fonts/AtkinsonHyperlegible-Bold.ttf"
 base64 -d "$ROOT/ci/fonts_b64/Aller_Rg.ttf.b64" > "$PROJ/game/phone/assets/Aller_Rg.ttf"
-base64 -d "$ROOT/ci/fonts_b64/Metropolis-Regular.otf.b64" > "$PROJ/game/phone/assets/Metropolis-Regular.otf"
+cat "$ROOT"/ci/fonts_b64/Metropolis-Regular.otf.b64.part* | base64 -d > "$PROJ/game/phone/assets/Metropolis-Regular.otf"
 ls -la "$PROJ/game/gui/fonts" "$PROJ/game/phone/assets"
 
 # Optional app icon from the Mac bundle (ios_populate tolerates its absence).
