@@ -1,0 +1,43 @@
+name: build-ios-agent17
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Build unsigned IPA and upload to GoFile
+        shell: bash
+        run: |
+          set -o pipefail
+          bash ci/build_agent17.sh 2>&1 | tee build_agent17.log
+
+      - name: Report results to renpy-ios-results branch
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p ci-results
+          if [ -f build_agent17.log ]; then tail -n 4000 build_agent17.log > ci-results/build_agent17.log; else echo "build_agent17.log missing at workspace root" > ci-results/build-missing.txt; ls -la >> ci-results/build-missing.txt; fi
+          if [ -f work_agent17/result.json ]; then cp work_agent17/result.json ci-results/result_agent17.json; fi
+          echo "job_status=${{ job.status }}" > ci-results/status_agent17.txt
+          date -u >> ci-results/status_agent17.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f ci-results
+          git commit -m "CI results (agent17)" || echo "nothing to commit"
+          git push --force origin HEAD:renpy-ios-results || true
