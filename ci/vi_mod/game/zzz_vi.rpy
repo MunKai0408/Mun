@@ -15,6 +15,36 @@ init -10 python:
     # overlay from the dialogue screen, as a release build should be.
     persistent.proofing_mode = False
 
+    # FIX 2 (iOS crash #2): Ren'Py on iPhone reports sys.platform ==
+    # "darwin", so the game's get_os_language() (2_utils/call_to_server.rpy)
+    # takes the macOS branch and runs the `defaults` command through
+    # subprocess (get_mac_language). Spawning processes is forbidden on
+    # iOS — it raises PermissionError, which the game's
+    # `except subprocess.CalledProcessError` does NOT catch, and
+    # 2_utils/auto_locale.rpy (init -1) calls it at startup: crash.
+    # Wrap subprocess.run/check_call so OS-level failures return an empty
+    # result instead of raising; the game then treats the locale as
+    # unknown and carries on (the Vietnamese preset below applies anyway).
+    import subprocess as _sp
+    _orig_sp_run = _sp.run
+    _orig_sp_check_call = _sp.check_call
+
+    def _sp_run_safe(*args, **kwargs):
+        try:
+            return _orig_sp_run(*args, **kwargs)
+        except OSError:
+            _cmd = args[0] if args else kwargs.get("args", [])
+            return _sp.CompletedProcess(_cmd, 0, stdout="", stderr="")
+
+    def _sp_check_call_safe(*args, **kwargs):
+        try:
+            return _orig_sp_check_call(*args, **kwargs)
+        except OSError:
+            return 0
+
+    _sp.run = _sp_run_safe
+    _sp.check_call = _sp_check_call_safe
+
 init 1000 python:
     try:
         _vi_lan = lang_object(
