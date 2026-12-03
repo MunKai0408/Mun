@@ -1,8 +1,8 @@
-
+﻿
 translate vi strings:
 
     old "Extras"
-    new "Mở rộng"
+    new "Việt Hoá Bởi Bear"
 
     old "Gallery"
     new "Thư viện ảnh"
