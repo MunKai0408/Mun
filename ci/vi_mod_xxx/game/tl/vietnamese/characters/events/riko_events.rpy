@@ -4084,3 +4084,7 @@ translate vietnamese strings:
     old "{emoji=hearteyes}"
     new "{emoji=hearteyes}"
 
+translate vietnamese strings:
+
+    old "Your body is a bio-forge. By intuitively decoding molecular structures, you can refine, mutate, and discharge your own fluids as anything. What doesn't kill you makes you stronger."
+    new "Cơ thể bạn là một lò rèn sinh học. Bằng cách giải mã cấu trúc phân tử theo trực giác, bạn có thể tinh luyện, đột biến và phóng thích dịch cơ thể của mình thành bất cứ thứ gì. Những gì không giết được bạn sẽ khiến bạn mạnh hơn."

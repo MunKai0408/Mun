@@ -6,3 +6,7 @@ translate vietnamese strings:
     old "X"
     new "X"
 
+translate vietnamese strings:
+
+    old "That's all. For now."
+    new "Chỉ có thế thôi. Tạm thời là vậy."

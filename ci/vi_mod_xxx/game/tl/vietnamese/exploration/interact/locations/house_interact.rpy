@@ -934,3 +934,7 @@ translate vietnamese strings:
     old "Let me in"
     new "Cho tôi vào"
 
+translate vietnamese strings:
+
+    old "Your charisma increased by 1"
+    new "Sự quyến rũ của bạn tăng thêm 1"

@@ -100,7 +100,7 @@ translate vietnamese office_computer_interact_1b3122f2:
 translate vietnamese office_computer_interact_53afd058:
 
     # "{color=#c20909ff}[[INT CHECK FAILED]]{/color}"
-    "{color=#c20909ff}[[INT CHECK FAILED]]{/color}"
+    "{color=#c20909ff}[[KIỂM TRA TRÍ TUỆ THẤT BẠI]]{/color}"
 
 # game/exploration/interact/locations/company_interact.rpy:78
 translate vietnamese office_computer_interact_d89d4ab7:
@@ -112,7 +112,7 @@ translate vietnamese office_computer_interact_d89d4ab7:
 translate vietnamese office_computer_interact_49746f54:
 
     # "{color=#0abb28ff}[[INT CHECK SUCCEEDED]]{/color}"
-    "{color=#0abb28ff}[[INT CHECK SUCCEEDED]]{/color}"
+    "{color=#0abb28ff}[[KIỂM TRA TRÍ TUỆ THÀNH CÔNG]]{/color}"
 
 # game/exploration/interact/locations/company_interact.rpy:83
 translate vietnamese office_computer_interact_8a276bbf:

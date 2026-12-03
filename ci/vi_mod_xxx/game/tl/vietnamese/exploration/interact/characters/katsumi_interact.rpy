@@ -630,3 +630,7 @@ translate vietnamese strings:
     old "Preference"
     new "Sở thích"
 
+translate vietnamese strings:
+
+    old "A cup of instant coffee. Just like instant noodle, just put in hot water and enjoy! Taste not guaranteed."
+    new "Một ly cà phê hòa tan. Giống như mì ăn liền, chỉ cần cho nước nóng vào và thưởng thức! Không đảm bảo ngon."

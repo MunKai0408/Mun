@@ -3478,3 +3478,7 @@ translate vietnamese strings:
     old "Follow your emotion (Anal fuck)"
     new "Làm theo cảm xúc (Quan hệ qua đường hậu môn)"
 
+translate vietnamese strings:
+
+    old "Love it or hate it, you cannot live without it!"
+    new "Dù yêu hay ghét, bạn cũng không thể sống thiếu nó!"

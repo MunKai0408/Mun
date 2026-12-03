@@ -28,7 +28,7 @@ translate vietnamese prologue_2acfce62_2:
 translate vietnamese prologue_7327046e:
 
     # "Lead operator" "Status are green across the board. The experiment is clear to begin."
-    "Người điều hành chính" "Status are green across the board. The experiment is clear to begin."
+    "Người điều hành chính" "Mọi chỉ số đều xanh trên toàn bảng. Thí nghiệm có thể bắt đầu."
 
 # game/story/prologue.rpy:21
 translate vietnamese prologue_4f97f077:
@@ -40,7 +40,7 @@ translate vietnamese prologue_4f97f077:
 translate vietnamese prologue_bf628967:
 
     # "Lead operator" "Yes Ma'am."
-    "Người điều hành chính" "Yes Ma'am."
+    "Người điều hành chính" "Vâng, thưa bà."
 
 # game/story/prologue.rpy:24
 translate vietnamese prologue_46c3e79c:
@@ -1300,3 +1300,7 @@ translate vietnamese strings:
     old "Do you want to watch the tutorial?"
     new "Bạn có muốn xem hướng dẫn không?"
 
+translate vietnamese strings:
+
+    old "So much knowledge and information contain within!"
+    new "Chứa đựng biết bao tri thức và thông tin bên trong!"

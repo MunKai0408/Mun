@@ -34,3 +34,15 @@ translate vietnamese strings:
     old "OBJECTIVE"
     new "MỤC TIÊU"
 
+translate vietnamese strings:
+
+    old "Your strength. Punch through concrete. Tank a missle. Might makes right."
+    new "Sức mạnh của bạn. Đấm xuyên bê tông. Chịu đựng được cả tên lửa. Kẻ mạnh là kẻ đúng."
+    old "Your intelligence. what seperates different levels of lifeform. How deep is your mind? "
+    new "Trí tuệ của bạn. Thứ phân định các cấp độ khác nhau của sinh vật. Tâm trí bạn sâu đến mức nào? "
+    old "Your agility. Affects how fast you can react, not just speed. As quick as the wind."
+    new "Sự nhanh nhẹn của bạn. Ảnh hưởng đến tốc độ phản ứng của bạn, không chỉ là tốc độ. Nhanh như gió."
+    old "Your charisma. Be charming, either through appearance or speech. Or both."
+    new "Sự quyến rũ của bạn. Hãy cuốn hút người khác, bằng ngoại hình hoặc bằng lời nói. Hoặc cả hai."
+    old "Your power attunement. Familiarize yourself with your powers and the sky is the limit."
+    new "Sự hòa hợp với sức mạnh của bạn. Hãy làm quen với sức mạnh của mình và bầu trời sẽ là giới hạn."

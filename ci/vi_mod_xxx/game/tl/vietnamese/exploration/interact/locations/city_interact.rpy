@@ -882,3 +882,7 @@ translate vietnamese strings:
     old "Buy butt plug"
     new "Mua nút hậu môn"
 
+translate vietnamese strings:
+
+    old "From me to you. Merry Christmas and Happy New Year! May you have a wonderful year :)"
+    new "Từ tôi gửi đến bạn. Chúc Giáng Sinh vui vẻ và Chúc Mừng Năm Mới! Chúc bạn một năm tuyệt vời :)"

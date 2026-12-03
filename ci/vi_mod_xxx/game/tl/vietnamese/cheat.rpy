@@ -84,3 +84,17 @@ translate vietnamese strings:
     old "Money"
     new "Tiền"
 
+translate vietnamese strings:
+
+    old "Change from [str(cheat_input)] to?"
+    new "Đổi từ [str(cheat_input)] thành?"
+    old "Manipulate the trust of whom?"
+    new "Thao túng độ tin tưởng của ai?"
+    old "Change the trust of [cheat_name] to?"
+    new "Đổi độ tin tưởng của [cheat_name] thành?"
+    old "Manipulate the progress of whom?"
+    new "Thao túng tiến trình của ai?"
+    old "Change the progress of [cheat_name] to?"
+    new "Đổi tiến trình của [cheat_name] thành?"
+    old "Change your fund to?"
+    new "Đổi tiền của bạn thành?"

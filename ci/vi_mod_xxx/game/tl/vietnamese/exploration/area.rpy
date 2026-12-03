@@ -6,3 +6,7 @@ translate vietnamese strings:
     old "House"
     new "Nhà"
 
+translate vietnamese strings:
+
+    old "New location unlocked!"
+    new "Đã mở khóa địa điểm mới!"
