@@ -1,0 +1,31 @@
+name: Mega upload
+
+on:
+  workflow_dispatch:
+
+jobs:
+  mega:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join parts and upload to MEGA
+        env:
+          MEGA_EMAIL: ${{ secrets.MEGA_EMAIL }}
+          MEGA_PASSWORD: ${{ secrets.MEGA_PASSWORD }}
+        run: python3 ci/mega_upload.py
+      - name: Publish result
+        if: always()
+        run: |
+          cp mega_result.json /tmp/mega_result.json 2>/dev/null || echo '{"error":"no result file"}' > /tmp/mega_result.json
+          mkdir -p /tmp/results && cd /tmp/results
+          git init -q
+          git config user.email "ci@example.com"
+          git config user.name "ci"
+          git remote add origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+          git fetch -q origin renpy-ios-results || true
+          git checkout -q -B renpy-ios-results origin/renpy-ios-results || git checkout -q --orphan renpy-ios-results
+          mkdir -p ci-results
+          cp /tmp/mega_result.json ci-results/mega_result.json
+          git add -f ci-results/mega_result.json
+          git commit -qm "mega result" || true
+          git push -q -f origin renpy-ios-results
