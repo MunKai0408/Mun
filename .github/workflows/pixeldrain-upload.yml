@@ -1,0 +1,30 @@
+name: Pixeldrain upload
+
+on:
+  workflow_dispatch:
+
+jobs:
+  pixeldrain:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join parts and upload to Pixeldrain
+        env:
+          PIXELDRAIN_API_KEY: ${{ secrets.PIXELDRAIN_API_KEY }}
+        run: python3 ci/pixeldrain_upload.py
+      - name: Publish result
+        if: always()
+        run: |
+          cp pixeldrain_result.json /tmp/pixeldrain_result.json 2>/dev/null || echo '{"error":"no result file"}' > /tmp/pixeldrain_result.json
+          mkdir -p /tmp/results && cd /tmp/results
+          git init -q
+          git config user.email "ci@example.com"
+          git config user.name "ci"
+          git remote add origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+          git fetch -q origin renpy-ios-results || true
+          git checkout -q -B renpy-ios-results origin/renpy-ios-results || git checkout -q --orphan renpy-ios-results
+          mkdir -p ci-results
+          cp /tmp/pixeldrain_result.json ci-results/pixeldrain_result.json
+          git add -f ci-results/pixeldrain_result.json
+          git commit -qm "pixeldrain result" || true
+          git push -q -f origin renpy-ios-results
