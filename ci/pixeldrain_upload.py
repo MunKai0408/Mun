@@ -19,20 +19,20 @@ import urllib.request
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 PARTS = [
-    ("UUle8Daq", "MHXX_Vietnamese_trimmed.3ds.part000", 576716800,
-     "ea566ac82a08eb44cd6274e55c4b2f1f"),
-    ("8CKr81cs", "MHXX_Vietnamese_trimmed.3ds.part001", 576716800,
-     "19b1b35ecb3115bc142df2c3e462d74c"),
-    ("hJTE4a4o", "MHXX_Vietnamese_trimmed.3ds.part002", 576716800,
-     "d24aade25561d3378f39bdcbce27e9b7"),
-    ("NpC2WxvU", "MHXX_Vietnamese_trimmed.3ds.part003", 576716800,
-     "681693b8f11eb80aa7411b17e3754b42"),
-    ("2be460Ez", "MHXX_Vietnamese_trimmed.3ds.part004", 62279680,
-     "afdd28ba4cf4558c5d84c808c87a2116"),
+    ("ZbfSm1N2", "MHXX_Vietnamese_trimmed.3ds.part000", 576716800,
+     "6763f15a719e40eea285bb2011c6c4a7"),
+    ("sXWxRH25", "MHXX_Vietnamese_trimmed.3ds.part001", 576716800,
+     "64f46caad5af703c5823b441e721df0d"),
+    ("Xy2v84CK", "MHXX_Vietnamese_trimmed.3ds.part002", 576716800,
+     "e54ef0e76ec329f628162a8cd5f6425a"),
+    ("GDOIAS5d", "MHXX_Vietnamese_trimmed.3ds.part003", 576716800,
+     "c20c486b60077d50cd087cb080053d70"),
+    ("HQukmTzi", "MHXX_Vietnamese_trimmed.3ds.part004", 62287872,
+     "73cb8368171848c095f098b55a11ff7d"),
 ]
-JOINED_NAME = "MHXX_Vietnamese_v5_trimmed.3ds"
-JOINED_SIZE = 2369146880
-JOINED_MD5 = "ab2a83d35699ce6dcfa1cf83294cd1cc"
+JOINED_NAME = "MHXX_Vietnamese_v6_trimmed.3ds"
+JOINED_SIZE = 2369155072
+JOINED_MD5 = "998907d1d74c5b684d5ca292b196ace0"
 
 CI_DIR = os.path.dirname(os.path.abspath(__file__))
 WORK = os.path.join(os.getcwd(), "joinwork")
