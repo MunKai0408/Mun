@@ -50,7 +50,7 @@ with z.open(name) as fin, open("archive.rpa", "wb") as fout:
     shutil.copyfileobj(fin, fout, 1048576)
 print("extracted archive.rpa")
 PY
-python3 - <<'PY'
+cat > compress_rpa.py <<'PY'
 import pickle, zlib, os, io
 from multiprocessing import Pool
 from PIL import Image
@@ -93,6 +93,7 @@ if __name__ == '__main__':
     assert len(idx2) == len(IDX) and set(idx2) == set(IDX)
     print('rpa verify ok', len(idx2))
 PY
+python3 compress_rpa.py
 python3 - <<'PY'
 import zipfile, plistlib, shutil
 OLD = "Payload/Agent17 0.26.10.app/"; NEW = "Payload/Agent17.app/"
