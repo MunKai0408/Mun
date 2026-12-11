@@ -41,45 +41,102 @@ MD5=$(md5 -q orig.ipa 2>/dev/null || md5sum orig.ipa | awk '{print $1}')
 [ "$MD5" = "be1407636036c81ea41bf80db1963aa1" ] || { echo "MD5 MISMATCH $MD5"; exit 1; }
 echo "orig verified md5 $MD5"
 
+pip3 install --quiet pillow || pip3 install --quiet --break-system-packages pillow
 python3 - <<'PY'
-import zipfile, plistlib, shutil, hashlib, json
-OLD="Payload/Agent17 0.26.10.app/"; NEW="Payload/Agent17.app/"
+import zipfile, shutil
+z = zipfile.ZipFile("orig.ipa")
+name = "Payload/Agent17 0.26.10.app/base/game/archive.rpa"
+with z.open(name) as fin, open("archive.rpa", "wb") as fout:
+    shutil.copyfileobj(fin, fout, 1048576)
+print("extracted archive.rpa")
+PY
+python3 - <<'PY'
+import pickle, zlib, os, io
+from multiprocessing import Pool
+from PIL import Image
+SRC = "archive.rpa"; DST = "archive_small.rpa"; KEY = 0x42424242
+f = open(SRC, 'rb'); h = f.readline().split(); f.seek(int(h[1], 16))
+IDX = pickle.loads(zlib.decompress(f.read())); f.close()
+def process(name):
+    with open(SRC, 'rb') as fh:
+        e = IDX[name][0]; fh.seek(e[0] ^ KEY); data = fh.read(e[1] ^ KEY)
+    if name.lower().endswith('.webp') and len(data) > 20000:
+        try:
+            im = Image.open(io.BytesIO(data)); im.load()
+            if im.mode not in ('RGB', 'RGBA'):
+                im = im.convert('RGBA' if 'A' in im.mode else 'RGB')
+            buf = io.BytesIO(); im.save(buf, 'WEBP', quality=70, method=1)
+            new = buf.getvalue()
+            if len(new) < len(data):
+                return name, new
+        except Exception as ex:
+            print('FAIL', name, ex, flush=True)
+    return name, data
+if __name__ == '__main__':
+    names = sorted(IDX.keys()); results = {}; done = 0
+    with Pool(4) as pool:
+        for name, data in pool.imap_unordered(process, names, chunksize=16):
+            results[name] = data; done += 1
+            if done % 2000 == 0:
+                print(done, flush=True)
+    header = b'RPA-3.0 %016x %08x\n' % (0, KEY); new_idx = {}
+    with open(DST, 'wb') as out:
+        out.write(header)
+        for name in names:
+            data = results[name]; pos = out.tell(); out.write(data)
+            new_idx[name] = [(pos ^ KEY, len(data) ^ KEY, b'')]
+        off = out.tell(); out.write(zlib.compress(pickle.dumps(new_idx, protocol=2)))
+        out.seek(0); out.write(b'RPA-3.0 %016x %08x\n' % (off, KEY))
+    print('small rpa', os.path.getsize(DST), flush=True)
+    f = open(DST, 'rb'); h = f.readline().split(); f.seek(int(h[1], 16))
+    idx2 = pickle.loads(zlib.decompress(f.read()))
+    assert len(idx2) == len(IDX) and set(idx2) == set(IDX)
+    print('rpa verify ok', len(idx2))
+PY
+python3 - <<'PY'
+import zipfile, plistlib, shutil
+OLD = "Payload/Agent17 0.26.10.app/"; NEW = "Payload/Agent17.app/"
 def build(out, drop):
-    zin=zipfile.ZipFile("orig.ipa")
-    with zipfile.ZipFile(out,"w",zipfile.ZIP_DEFLATED,compresslevel=6,allowZip64=True) as zo:
-        p=zipfile.ZipInfo("Payload/"); p.external_attr=0o40755<<16; p.create_system=3
-        zo.writestr(p,b"")
+    zin = zipfile.ZipFile("orig.ipa")
+    with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED, compresslevel=1, allowZip64=True) as zo:
+        p = zipfile.ZipInfo("Payload/"); p.external_attr = 0o40755 << 16; p.create_system = 3
+        zo.writestr(p, b"")
         for i in zin.infolist():
-            if not i.filename.startswith(OLD): continue
-            rel=i.filename[len(OLD):]
-            if rel in drop: print("drop",rel); continue
-            if rel=="Agent17 0.26.10": rel="Agent17"
-            zi=zipfile.ZipInfo(NEW+rel,date_time=i.date_time)
-            zi.external_attr=i.external_attr; zi.create_system=3
-            zi.compress_type=zipfile.ZIP_STORED if rel=="base/game/archive.rpa" else zipfile.ZIP_DEFLATED
-            if rel=="Info.plist":
-                pl=plistlib.loads(zin.read(i))
-                pl["CFBundleExecutable"]="Agent17"; pl["CFBundleName"]="Agent17"; pl["CFBundleDisplayName"]="Agent17"
-                zo.writestr(zi,plistlib.dumps(pl,fmt=plistlib.FMT_BINARY))
+            if not i.filename.startswith(OLD):
+                continue
+            rel = i.filename[len(OLD):]
+            if rel in drop:
+                continue
+            if rel == "Agent17 0.26.10":
+                rel = "Agent17"
+            zi = zipfile.ZipInfo(NEW + rel, date_time=i.date_time)
+            zi.external_attr = i.external_attr; zi.create_system = 3
+            zi.compress_type = zipfile.ZIP_DEFLATED
+            if rel == "Info.plist":
+                pl = plistlib.loads(zin.read(i))
+                pl["CFBundleExecutable"] = "Agent17"; pl["CFBundleName"] = "Agent17"; pl["CFBundleDisplayName"] = "Agent17"
+                zo.writestr(zi, plistlib.dumps(pl, fmt=plistlib.FMT_BINARY))
             elif i.is_dir():
-                zo.writestr(zi,b"")
+                zo.writestr(zi, b"")
+            elif rel == "base/game/archive.rpa":
+                with open("archive_small.rpa", "rb") as fin, zo.open(zi, "w", force_zip64=True) as fout:
+                    shutil.copyfileobj(fin, fout, 1048576)
             else:
-                with zin.open(i) as fin, zo.open(zi,"w",force_zip64=True) as fout:
-                    shutil.copyfileobj(fin,fout,1024*1024)
-    z=zipfile.ZipFile(out); names=z.namelist()
+                with zin.open(i) as fin, zo.open(zi, "w", force_zip64=True) as fout:
+                    shutil.copyfileobj(fin, fout, 1048576)
+    z = zipfile.ZipFile(out); names = z.namelist()
     assert z.testzip() is None
-    pl=plistlib.loads(z.read("Payload/Agent17.app/Info.plist"))
-    assert pl["CFBundleExecutable"]=="Agent17"
-    print(out,"entries",len(names),"cheat",any("zz_cheat" in n for n in names),
-          "zzz_vi",any("zzz_vi" in n for n in names))
-build("Agent17-0.26.10-mod.ipa",set())
-build("Agent17-0.26.10-clean.ipa",{"base/game/zz_cheat.rpyc","base/game/zzz_vi.rpyc"})
+    pl = plistlib.loads(z.read("Payload/Agent17.app/Info.plist"))
+    assert pl["CFBundleExecutable"] == "Agent17" and pl["CFBundleIdentifier"] == "com.domain.Agent1702610"
+    print(out, "entries", len(names), "cheat", any("zz_cheat" in n for n in names), "zzz_vi", any("zzz_vi" in n for n in names))
+build("Agent17-0.26.10-mod-small.ipa", set())
+build("Agent17-0.26.10-clean-small.ipa", {"base/game/zz_cheat.rpyc", "base/game/zzz_vi.rpyc"})
 PY
 
 python3 - <<'PY'
 import subprocess, json, hashlib, os
 result={}
-for key,f in (("mod","Agent17-0.26.10-mod.ipa"),("clean","Agent17-0.26.10-clean.ipa")):
+for key,f in (("mod","Agent17-0.26.10-mod-small.ipa"),("clean","Agent17-0.26.10-clean-small.ipa")):
     md5=hashlib.md5(open(f,"rb").read()).hexdigest()
     size=os.path.getsize(f)
     print(f,size,md5,flush=True)
